@@ -1,0 +1,126 @@
+id,category,hinglish_text,english_gloss,note
+A01,cross_intent_ambiguity,Mera alarm off karo,Turn my alarm off,"SILENCE_ALARM (it's ringing, stop it) vs DELETE_ALARM (remove it from schedule)"
+A02,cross_intent_ambiguity,Alarm thoda aage kar do,Push the alarm back a bit,SNOOZE_ALARM (if currently ringing) vs UPDATE_ALARM (if not yet triggered)
+A03,cross_intent_ambiguity,Timer band karo,Stop/close the timer,PAUSE_TIMER vs DELETE_TIMER
+A04,cross_intent_ambiguity,Timer wapas se shuru karo,Start the timer over again,RESTART_TIMER (same timer) vs CREATE_TIMER (a new one)
+A05,cross_intent_ambiguity,Timer change karo,Change the timer,UPDATE_TIMER vs ADD_TIME_TIMER vs SUBTRACT_TIME_TIMER -- unspecified what kind of change
+A06,cross_intent_ambiguity,Timer firse set karo,Set the timer again,RESTART_TIMER (same one) vs CREATE_TIMER (new one)
+A07,cross_intent_ambiguity,Music band karo,Stop the music,PAUSE_MUSIC vs STOP_MUSIC
+A08,cross_intent_ambiguity,Yeh gaana dubara chalao,Play this song again,REPLAY_MUSIC (once more) vs LOOP_MUSIC (repeatedly)
+A09,cross_intent_ambiguity,Is gaane ko list mein daal do,Put this song in the list,"ADD_TO_PLAYLIST_MUSIC (existing) vs CREATE_PLAYLIST_MUSIC (new, unspecified which list)"
+A10,cross_intent_ambiguity,"Gaana pasand nahi aaya, hata do","Didn't like the song, get rid of it",DISLIKE_MUSIC vs SKIP_TRACK_MUSIC vs REMOVE_FROM_PLAYLIST_MUSIC
+A11,cross_intent_ambiguity,Reminder update kardo,Update the reminder,UPDATE_REMINDER_DATE_TIME vs UPDATE_REMINDER_TODO -- unspecified what to update
+A12,cross_intent_ambiguity,Mera reminder kya hai,What's my reminder,GET_REMINDER vs GET_REMINDER_DATE_TIME vs GET_REMINDER_AMOUNT
+A13,cross_intent_ambiguity,Meeting ka reminder dikhao,Show the meeting reminder,cross-domain: GET_REMINDER vs GET_EVENT
+A14,cross_intent_ambiguity,Wahan pahuchne mein kitna time lagega?,How long till I get there?,GET_ESTIMATED_DURATION (a length) vs GET_ESTIMATED_ARRIVAL (a clock time)
+A15,cross_intent_ambiguity,Raste ka kya haal hai,What's the state of the route,GET_INFO_TRAFFIC vs GET_INFO_ROAD_CONDITION
+A16,cross_intent_ambiguity,Mujhe wahan tak ka rasta batao,Tell me the way there,GET_DIRECTIONS vs GET_DISTANCE
+A17,cross_intent_ambiguity,Traffic mein kitna time lagega,How much time in traffic,GET_ESTIMATED_DURATION vs GET_INFO_TRAFFIC
+A18,cross_intent_ambiguity,Usko thumbs up bhej do,Send him a thumbs up,SEND_MESSAGE (new content) vs REACT_MESSAGE (reacting to existing message)
+A19,cross_intent_ambiguity,Uske message ka jawab do,Respond to his message,SEND_MESSAGE (typed reply) vs REACT_MESSAGE (just react)
+A20,cross_intent_ambiguity,Subah kaisa rahega,How will the morning be,GET_WEATHER vs GET_SUNRISE
+A21,cross_intent_ambiguity,Sky saaf hoga kya aaj,Will the sky be clear today,GET_WEATHER vs GET_SUNSET
+A22,cross_intent_ambiguity,Raste mein baarish hogi kya,Will it rain on the way,cross-domain: GET_WEATHER vs GET_INFO_ROAD_CONDITION
+A23,cross_intent_ambiguity,Concert ke baare mein bata,Tell me about the concert,cross-domain: GET_EVENT vs GET_REMINDER
+A24,cross_intent_ambiguity,Party kab hai,When's the party,cross-domain: GET_EVENT vs GET_REMINDER_DATE_TIME
+A25,cross_intent_ambiguity,Abhi nikalna sahi rahega kya,Would it be good to leave now,GET_ESTIMATED_DEPARTURE vs GET_INFO_TRAFFIC
+B01,out_of_schema,Mujhe ek achha joke sunao,Tell me a good joke,comedy/entertainment
+B02,out_of_schema,Aaj ka cricket score kya hai,What's today's cricket score,sports
+B03,out_of_schema,Mera bank balance check karo,Check my bank balance,banking/finance
+B04,out_of_schema,Maggi banane ki recipe batao,Tell me how to make Maggi noodles,cooking
+B05,out_of_schema,Taj Mahal kab bana tha,When was the Taj Mahal built,trivia/history
+B06,out_of_schema,"Mujhe naye shoes chahiye, kaha se lu","I need new shoes, where should I get them",shopping
+B07,out_of_schema,Aaj gym jana chahiye kya,Should I go to the gym today,fitness/health
+B08,out_of_schema,Physics ka homework help karo,Help with physics homework,education
+B09,out_of_schema,Naya Bollywood movie kaunsa release hua hai,What new Bollywood movie released,movies/entertainment
+B10,out_of_schema,Aaj ki badi news kya hai,What's today's big news,news
+B11,out_of_schema,Election ka result kab aayega,When will the election result come,politics/news
+B12,out_of_schema,"Mera phone slow chal raha hai, kya karu","My phone is running slow, what should I do",tech support
+B13,out_of_schema,Goa mein hotel book karna hai,Need to book a hotel in Goa,travel/booking
+B14,out_of_schema,"Mera kutta bimaar lag raha hai, kya karu","My dog seems sick, what should I do",pets
+B15,out_of_schema,PUBG mein rank kaise badhaye,How to increase rank in PUBG,gaming
+B16,out_of_schema,2 BHK flat ka rent kitna hoga yahan,How much would a 2BHK rent be here,real estate
+B17,out_of_schema,Interview ke liye kaise prepare karu,How should I prepare for an interview,career
+B18,out_of_schema,Mujhe date pe le jaane ka idea do,Give me an idea for a date,relationships
+B19,out_of_schema,"Ghar ka AC kharab hai, mechanic bulao","The AC is broken, call a technician",home maintenance
+B20,out_of_schema,Tulsi ka paudha kaise lagaye,How to plant a tulsi plant,gardening
+B21,out_of_schema,Aaj kya pehnu party ke liye,What should I wear for the party,fashion
+B22,out_of_schema,Mera rashifal kya kehta hai aaj,What does my horoscope say today,astrology
+B23,out_of_schema,Yeh sentence Hindi mein translate karo,Translate this sentence into Hindi,translation
+B24,out_of_schema,Is equation ko solve karo,Solve this equation,math help
+B25,out_of_schema,Zindagi ka matlab kya hai,What's the meaning of life,philosophical
+C01,fragmentary,Haan wo wala,"Yeah, that one","dangling reference, no antecedent"
+C02,fragmentary,Kal subah,Tomorrow morning,"time phrase, no action"
+C03,fragmentary,Ko please,(not a real sentence fragment),incomplete grammatical fragment
+C04,fragmentary,Wahi jo maine bola tha,The one I mentioned,dangling reference
+C05,fragmentary,Thoda sa,A little bit,"quantity fragment, no subject or action"
+C06,fragmentary,Uske baad,After that,"time fragment, no action"
+C07,fragmentary,Nahi yaar,No dude,pure reactive interjection
+C08,fragmentary,Aur kuch nahi,Nothing else,"trailing/dangling, no action"
+C09,fragmentary,Jaise pehle tha,Like it was before,"dangling reference, no stated action"
+C10,fragmentary,Kyun nahi,Why not,"reactive fragment, no actionable content"
+C11,fragmentary,5 minute mein,In 5 minutes,"time phrase, no action"
+C12,fragmentary,Office ke paas,Near the office,"location phrase, no action"
+C13,fragmentary,Bas kar do,Just do it,vague action with no specified object
+C14,fragmentary,Us gaane wala,That song one,dangling reference
+C15,fragmentary,Are yaar,Oh man / ugh,pure interjection
+C16,fragmentary,Matlab kya,Meaning what?,confusion/clarification fragment
+C17,fragmentary,Chalo theek hai,"Okay fine, let's go","filler acknowledgment, no request"
+C18,fragmentary,Uska number,His number,"dangling noun phrase, no verb"
+C19,fragmentary,Kal wala,Yesterday's / tomorrow's one,"dangling reference, ambiguous even in time direction"
+C20,fragmentary,Achha thik hai fir,Okay fine then,"filler, no request"
+C21,fragmentary,Woh kaam,That task,"dangling noun phrase, no verb"
+C22,fragmentary,Bas ek second,Just a second,"filler, no request"
+C23,fragmentary,Kaise bhi,However / whatever,"vague, non-actionable"
+C24,fragmentary,Jo bhi ho,Whatever happens,"vague, non-actionable"
+C25,fragmentary,Pata nahi yaar,I don't know man,"filler, no request"
+D01,contradictory,Alarm set karo lekin mat karo,Set the alarm but don't,direct negation
+D02,contradictory,"Reminder cancel karo, nahi nahi rehne do, actually cancel hi karo","Cancel it, no leave it, actually cancel it",flip-flop
+D03,contradictory,Timer band bhi karo aur chalu bhi rakho,Turn it off and also keep it running,direct contradiction
+D04,contradictory,Gaana bajao par mat bajao,Play the song but don't play it,direct negation
+D05,contradictory,Message bhejo par mat bhejna,Send the message but don't send it,direct negation
+D06,contradictory,"Reminder 5 baje ka set karo, nahi 6 baje ka, nahi wapas 5 baje ka hi","Set for 5, no 6, no actually 5 again",flip-flop on details
+D07,contradictory,Alarm ko snooze karo lekin abhi hi bajne do,Snooze the alarm but let it ring right now,contradiction
+D08,contradictory,Route dikhao lekin mat dikhao,Show the route but don't show it,direct negation
+D09,contradictory,Playlist mein add karo phir hata do phir wapas add karo,"Add to playlist, remove, then add again",flip-flop
+D10,contradictory,"Timer 10 minute ka karo, nahi 5 minute, nahi bas jaisa tha waisa hi rehne do","Make it 10 min, no 5, no leave it as it was",flip-flop
+D11,contradictory,Weather batao lekin mujhe janna nahi hai,Tell me the weather but I don't want to know,direct contradiction
+D12,contradictory,Music loop karo par sirf ek baar,Loop the music but only once,internal contradiction (loop implies repeat)
+D13,contradictory,Reminder ka time badlo par time wahi rakho,Change the reminder time but keep it the same,direct contradiction
+D14,contradictory,Directions do lekin mujhe rasta nahi chahiye,Give directions but I don't want the route,direct contradiction
+D15,contradictory,"Alarm delete karo, nahi wait, haan karo, nahi mat karo","Delete it, wait, yes, no don't",multi-step flip-flop
+D16,contradictory,Gaana skip karo lekin yehi gaana chalao,Skip the song but play this same song,direct contradiction
+D17,contradictory,Event ke baare mein batao lekin kuch mat batana,Tell me about the event but don't tell me anything,direct contradiction
+D18,contradictory,Timer resume karo lekin pause hi rehne do,Resume the timer but keep it paused,direct contradiction
+D19,contradictory,Message ignore karo lekin reply bhi do,Ignore the message but also reply,direct contradiction
+D20,contradictory,Reminder banao lekin koi reminder nahi chahiye,Create a reminder but I don't want any reminder,direct contradiction
+D21,contradictory,Playlist naya banao lekin purani wali hi use karo,Make a new playlist but use the old one,direct contradiction
+D22,contradictory,Traffic dikhao lekin traffic ki baat mat karo,Show traffic but don't talk about traffic,direct contradiction
+D23,contradictory,Alarm 7 baje ka set karo aur 7 baje ka mat set karo,Set alarm for 7 and don't set it for 7,direct negation
+D24,contradictory,"Timer mein 2 minute add karo, phir wahi 2 minute subtract kardo","Add 2 min to timer, then subtract the same 2 min",net-cancel contradiction
+D25,contradictory,Reminder ka location set karo lekin location mat batao,Set the reminder's location but don't tell me the location,direct contradiction
+E01,unsupported_in_domain,Muje timer par two minute ki warning dijiye,give me a two minute warning on the timer,"Real annotated example, original label: UNSUPPORTED_TIMER"
+E02,unsupported_in_domain,Please aaj nahi,Not today please,"Real annotated example, original label: UNSUPPORTED_ALARM"
+E03,unsupported_in_domain,"mujhe subah 9 baje nikalne ke liye yaad dilane ke liye mera route set kare, taaki mai waha subah 10 baje tak pahunch saku","Set my route to remind me to leave a 9 am , so I am there by 10 am","Real annotated example, original label: UNSUPPORTED_NAVIGATION"
+E04,unsupported_in_domain,mujhe bataen ki mujhe kuch cool art kaha mil sakta hai,let me know where i can find some cool art,"Real annotated example, original label: UNSUPPORTED_EVENT"
+E05,unsupported_in_domain,Brazil me baarish ka mausam kab hota hai,When is the rainy season in Brazil,"Real annotated example, original label: UNSUPPORTED_WEATHER"
+E06,unsupported_in_domain,Har 30 minutes me bajne ke liye timer set karo,set timer to go off every 30 minutes,"Real annotated example, original label: UNSUPPORTED_TIMER"
+E07,unsupported_in_domain,is area me akhiri bar kab barf giri thi,when is the last time it snowed in this area,"Real annotated example, original label: UNSUPPORTED_WEATHER"
+E08,unsupported_in_domain,los angeles me sabse lightest traffic day konsa he,what is the lightest traffic day in los angeles,"Real annotated example, original label: UNSUPPORTED_NAVIGATION"
+E09,unsupported_in_domain,Kya abhi april me Austin me The Decemberists dekhne ke liye tickets available he,Are there still tickets available to see The Decemberists in Austin in April,"Real annotated example, original label: UNSUPPORTED_EVENT"
+E10,unsupported_in_domain,timer khatam hone par vibrate ko remove kare,Remove vibrate when timer ends,"Real annotated example, original label: UNSUPPORTED_TIMER"
+E11,unsupported_in_domain,Tampa ma kis road ka traffic sabse kharab he,Which road has the worst traffic in Tampa,"Real annotated example, original label: UNSUPPORTED_NAVIGATION"
+E12,unsupported_in_domain,Hum kal kitne mm ki baarish ki ummeed karte hai?,How many mm of rain do we expect for tomorrow ?,"Real annotated example, original label: UNSUPPORTED_WEATHER"
+E13,unsupported_in_domain,2 pm ka alarm poore week aur next week ke liye set kare,set a 2 pm alarm for the rest of the week and next week,"Real annotated example, original label: UNSUPPORTED_ALARM"
+E14,unsupported_in_domain,Traffic aur construction jab nahi ho tab city me drive karne ka sabse acha time konsa he,what time is the best time to drive into the city without traffic and construction,"Real annotated example, original label: UNSUPPORTED_NAVIGATION"
+E15,unsupported_in_domain,SIMI - VALLY ke liye HW 5 ya HW 405 konsa raasta tez he,WHICH WAY IS FASTER HW 5 OR HW 405 TO SIMI - VALLY,"Real annotated example, original label: UNSUPPORTED_NAVIGATION"
+E16,unsupported_in_domain,Kya aap popular songs ko current charts me list karsakte hai?,Will you list popular songs in current charts ?,"Real annotated example, original label: UNSUPPORTED_MUSIC"
+E17,unsupported_in_domain,alarm setup ko laao,Bring up the alarm setup,"Real annotated example, original label: UNSUPPORTED_ALARM"
+E18,unsupported_in_domain,mere liye ek podcast bajao,play me a podcast,"Real annotated example, original label: UNSUPPORTED_MUSIC"
+E19,unsupported_in_domain,Mere liye kurt vile dwara pretty pimpin jaise songs bajao,play me songs like pretty pimpin by kurt vile,"Real annotated example, original label: UNSUPPORTED_MUSIC"
+E20,unsupported_in_domain,New York me 9th sadak par garbage ka truck kab kachra uthata hai,When does the garbage truck come pick up garbage on 9th street in New York,"Real annotated example, original label: UNSUPPORTED_EVENT"
+E21,unsupported_in_domain,show rokein,pause show,"Real annotated example, original label: UNSUPPORTED_TIMER"
+E22,unsupported_in_domain,Kya me aaj raat meteor shower dekh paunga,Will I be able to see the meteor shower tonight,"Real annotated example, original label: UNSUPPORTED_WEATHER"
+E23,unsupported_in_domain,7 dinon ke liye sabhi existing alarms ko rok den aur phir se shuru karen,Pause all existing alarms for 7 days then resume,"Real annotated example, original label: UNSUPPORTED_ALARM"
+E24,unsupported_in_domain,6th aur 7th ke selections ko repeat kare,Repeat the 6th and 7th selections,"Real annotated example, original label: UNSUPPORTED_MUSIC"
+E25,unsupported_in_domain,ek hafte tak har ghantey ke liye alert set kare,Set alert for every hour for one week,"Real annotated example, original label: UNSUPPORTED_TIMER"

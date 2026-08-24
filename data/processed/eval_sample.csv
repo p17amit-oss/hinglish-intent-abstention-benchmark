@@ -1,0 +1,1201 @@
+cs_query,en_query,intent,domain
+iheartradio par default music app ko set kare,set default music app to iheartradio,SET_DEFAULT_PROVIDER_MUSIC,music
+album ko phir se shuru kare,repeat album,REPLAY_MUSIC,music
+weather forecast kya hai ?,What is the weather forecast ?,GET_WEATHER,weather
+Please Susie ko message bhejo ki Mai usse game me milna chahta hu.,Please send a message to Susie that I want her to meet me at the game .,SEND_MESSAGE,messaging
+kya kal barf padegi ?,Is it going to snow tomorrow ?,GET_WEATHER,weather
+"Saath hee, agle paanch songs par shuffle karen","Also , shuffle on the next five songs",START_SHUFFLE_MUSIC,music
+Kya aaj raat kuch alag hone wala hai,Anything different happening tonight,GET_EVENT,event
+track band kardo,Stop the track,STOP_MUSIC,music
+kya aap kal raat mere hair appointment ke liye reminder set kar sakte hai,Can you set a reminder for my hair appointment tomorrow night,CREATE_REMINDER,reminder
+please teesre song ko phir se bajao .,Play the third song again please .,REPLAY_MUSIC,music
+timer ko stop kare,Stop the timer,PAUSE_TIMER,timer
+mujhe boliye agley paanch dino ke liye mausam kaisa rahega,Tell me what the weather will be like over the next five days .,GET_WEATHER,weather
+bahar kaisa lag raha hai,how ' s it looking outside,GET_WEATHER,weather
+please 5 minutes me timer shuru kare,resume the timer in 5 minutes please,RESUME_TIMER,timer
+top 100 bajao mere liye,play me top 100,PLAY_MUSIC,music
+har 10 minutes ke liye alarm set kare,Set alarm for every 10 minutes,CREATE_ALARM,alarm
+"Mai tairne jaraha hu, to please 20 minutes ke liye timer set karen","I am going to swim , so please set a timer for 20 minutes",CREATE_TIMER,timer
+Kya mujhe Ann Wyatt ne koi texts kiye hai?,Did Ann Wyatt send me any texts ?,GET_MESSAGE,messaging
+last timer ko delete kare,delete the last timer,DELETE_TIMER,timer
+Mai chahta hu ke aap abhi ek video message bheje,i need you to send a video message now,SEND_MESSAGE,messaging
+ek reminder set karo ke winnie ' s birthday party is 8 / 27 at 11a . m .,set a reminder that winnie ' s birthday party is 8 / 27 at 11a . m .,CREATE_REMINDER,reminder
+september ke mahine ke liye thursdays par mere paas kaun se reminders hai,what reminders do i have on thursdays for the month of september,GET_REMINDER,reminder
+mera alarm kab band hoga ?,When will my alarm go off ?,GET_ALARM,alarm
+Christmas se pehle mai The Nutcracker kahaan dekh sakta hu,Where can I see The Nutcracker before Christmas,GET_EVENT,event
+Sunday ke liye mausam ka forecast please,Weather forecast for Sunday please,GET_WEATHER,weather
+Spotify par R & B bajayen,Play R & B on Spotify,PLAY_MUSIC,music
+Alarm par kitna samay bacha hai,How much time is left on alarm,GET_ALARM,alarm
+mere reminders se Pay the mortgage nikale .,Remove Pay the mortgage from my reminders .,DELETE_REMINDER,reminder
+tailgate party ke liye reminder set kare,Set reminder for the tailgate party,CREATE_REMINDER,reminder
+tuesday ke liye mere reminders dhunde,find my reminders for tuesday,GET_REMINDER,reminder
+mujhe 2 pm ko mere maa se milne ke liye yaad dilaye,Remind me to meet my mother at 2 pm .,CREATE_REMINDER,reminder
+kam se kam stop lights ke sath oswego ka raasta,route to oswego with least amount of stop lights,GET_DIRECTIONS,navigation
+Drive se mere destination tak kitna samay he,How long is the drive to my destination,GET_ESTIMATED_DURATION,navigation
+Agala song,next song,SKIP_TRACK_MUSIC,music
+mujhe 11 bajhe yaad dilao ki it is friday,remind me at 11 that it is friday,CREATE_REMINDER,reminder
+mujhe agla reminder dikhao,Show me the next reminder,GET_REMINDER,reminder
+please mujhe yaad dilaayen ki mujhe 6 july ko Ronnie ki wedding me jaana hai,please remind me that i am supposed to go to Ronnie ' s wedding on the 6th of July,SEND_MESSAGE,messaging
+aaj precipitation ke chance kya he?,What is the precipitation chance today ?,GET_WEATHER,weather
+Kal Melrose me karne ke liye chize,Stuff to do tomorrow on Melrose,GET_EVENT,event
+mere pas apne timer par kitna time bacha hai,how long do i have left on my timer,GET_TIMER,timer
+play list create karo,create a play list,CREATE_PLAYLIST_MUSIC,music
+Muje bataye ki shaam 5 baje mosam kesa hoga,Tell me what the weather will be at 5 pm,GET_WEATHER,weather
+kal sun set kab hai ?,When does the sun set tomorrow ?,GET_SUNSET,weather
+mujhe aj shaam 6 baje mera water bill mail karne ke liye yaad dilaen .,remind me to mail my water bill today at 6 pm .,CREATE_REMINDER,reminder
+timer ko restart kare.,Restart the timer .,RESTART_TIMER,timer
+agle weekend ko Holiday parties,Holiday parties next weekend,GET_EVENT,event
+Orlando me Anthony Hamilton ka concert,Anthony Hamilton concert in Orlando,GET_EVENT,event
+10 day forecast sunte hai,Let ' s hear the 10 day forecast,GET_WEATHER,weather
+aaj mausam kaisa hai,How is the weather today,GET_WEATHER,weather
+mai thoda classical piano music sunna chahta hu,I want to listen to some classical piano music,PLAY_MUSIC,music
+Beyonce ko skip karo.,Skip Beyonce .,SKIP_TRACK_MUSIC,music
+"Kal ke liye mere computer bag reminder me notebooks , extra pens aur computer paper add karen","Add notebooks , extra pens and computer paper to my computer bag reminder for tomorrow .",UPDATE_REMINDER_TODO,reminder
+mere doctor ke appointment ke alert ko set kardo jo two weeks me hai,Set an alert for my doctor ' s appointment in two weeks .,CREATE_REMINDER,reminder
+subah 5:15 ke liye recurring alarm banaye,Make a recurring alarm for 5 : 15 am,CREATE_ALARM,alarm
+meri sabhi music library ko shuffle karo aur bajao,Shuffle all my music library and play,START_SHUFFLE_MUSIC,music
+next month me Neil Diamond ke concerts ho rahe he,Neil Diamond concerts for next month,GET_EVENT,event
+Muje vo message pasand he.,Love that message .,REACT_MESSAGE,messaging
+Pandora music app banaye,Make Pandora music app,SET_DEFAULT_PROVIDER_MUSIC,music
+Muje lagta he ki Grill timer me se sirf five minutes delete kiya he,I think just five minutes deleted from grill timer .,SUBTRACT_TIME_TIMER,timer
+meri anniversary se ek hafta pehle ek reminder set karen,Set a reminder one week in advance of my anniversary,CREATE_REMINDER,reminder
+sabse sasta Cirque du Soleil show kya hai jisko mai is weekend dekh sakta hoon,What is the cheapest Cirque du Soleil show I can see this weekend,GET_EVENT,event
+kal sham 4 baje ke liye hairdressers ko ring karne ke liye ek \\nalarm reminder create karo,Create an alarm reminder to ring the hairdressers for tomorrow at 4 pm,CREATE_ALARM,alarm
+alarm set karo,Set an alarm,CREATE_ALARM,alarm
+kya aj garmi hone wali hai ?,Will it be hot today ?,GET_WEATHER,weather
+Muje shaam 5 baje remind karaye,remind me at 5 pm,CREATE_ALARM,alarm
+Is song ko roke,Pause this song,PAUSE_MUSIC,music
+Aaj ki humidity kya he,what is the humidity today,GET_WEATHER,weather
+Sally ko bolo ki Father's Day par party shaam 7 baje shuru hogi,Tell Sally the party starts at 7 PM on Father ' s Day,SEND_MESSAGE,messaging
+timer ko 5 minutes ke liye set kare,set the timer for 5 minutes,CREATE_TIMER,timer
+oak street par 5:00 am ko traffic kesa he,how is the traffic at 5 : 00 a . m on oak street,GET_INFO_TRAFFIC,navigation
+Paul ko message bhejkar puchiye ki wo is saal ke CK Alumni dinner par aane ka irada rakta hai,Send a message to Paul asking him if he intends to attend this year ' s CK Alumni dinner .,SEND_MESSAGE,messaging
+kya mujhe jacket ki zarurat hai ?,Do I need a jacket ?,GET_WEATHER,weather
+text reject karo,reject text,IGNORE_MESSAGE,messaging
+Kya Key West me 8/6/17 ko koi baarish hogi,Will there be any rain in Key West on 8 / 16 / 17,GET_WEATHER,weather
+mujhe bataye mausam kaisa hai,Tell me what the weather is,GET_WEATHER,weather
+Brian ko bolo ki mujhse seedhiyaun ke neeche library me milen,tell Brian to meet me in the library downstairs,SEND_MESSAGE,messaging
+monday 8 baje ke liye alarm create karo,create an alarm for Monday at 8,CREATE_ALARM,alarm
+Aaj kahan baarish horahi hai?,Where is it raining today ?,GET_WEATHER,weather
+timer ko phir se shuru karen please,Restart the timer please,RESTART_TIMER,timer
+kya aap ruke hue samay ko phir se shuru kar sakte hai,Can you resume the paused time,RESUME_TIMER,timer
+kal subah sunrise ka samay,Time of Sunrise tomorrow morning,GET_SUNRISE,weather
+Ek alarm lagaiye mujhe yaad dilane ke liye ki Friday subah 10 bajhe Plumber ko call karna hai,Set an alarm to remind me to call the plumber at 10 am on Friday,CREATE_ALARM,alarm
+coffee timer ko take off pause kare,Coffee timer take off pause,RESUME_TIMER,timer
+kya aaj hot hone wala he ?,Is it going to be hot today ?,GET_WEATHER,weather
+Please kya aap ek timer fix karsakte hai ?,can you please fix a timer,CREATE_TIMER,timer
+Vo music boring he,That music is boring,DISLIKE_MUSIC,music
+Please is song ko meri playlist me add karen.,Please add this song to my playlist .,ADD_TO_PLAYLIST_MUSIC,music
+Please 3 weeks ke liye Saturday aur Sunday 8 am ka alarm banaye.,Please make an alarm for Saturday and Sunday at 8 am for 3 weeks .,CREATE_ALARM,alarm
+"Ye song, mujhe pasand nahi.","This song , I don ' t like .",DISLIKE_MUSIC,music
+"theek hai , theek hai , mai tayyar hu","Ok , ok , I ' m up",SILENCE_ALARM,alarm
+kya hum laghbhagh traffic ko par kar chuke hai,Are we almost through the traffic,GET_INFO_TRAFFIC,navigation
+alumni 2012 thread ko ek message bhejo,Send a message to alumni 2012 thread,SEND_MESSAGE,messaging
+rnb bajaiye,play rnb,PLAY_MUSIC,music
+Please mujhe alarm set karne ke liye yaad dilayen,Please remind me to set an alarm .,CREATE_REMINDER,reminder
+timer se 5 minutes ka samay nikale,Take 5 minutes off the timer,SUBTRACT_TIME_TIMER,timer
+mere repeating alarms ko display kare,Display my repeating alarms,GET_ALARM,alarm
+time ko 12:00 baje ke liye set karen,set the time to 12 : 00,CREATE_TIMER,timer
+alarm repeat kare jab tak mai usey band karne nae boldeta,Repeat alarm until I say to turn it off,UPDATE_ALARM,alarm
+Please aapke paas ke Drake ke latest hits bajao,please play the lastest hits you have from Drake,PLAY_MUSIC,music
+Menlo Park ke pas aaj ka f Temperature,Temperature near Menlo Park today f,GET_WEATHER,weather
+Tuesday ko subah 9 baje bills ko mail karne ke liye kya aap reminder cancel karsakte hai,Can you cancel the reminder to mail the bills on Tuesday at 9 am ?,DELETE_REMINDER,reminder
+kal subah 7 bajhe ke liye ek alarm set kare,Set an alarm for 7 am tomorrow .,CREATE_ALARM,alarm
+Is CD par last ke do tracks par jaye,Skip to last two tracks on this CD,SKIP_TRACK_MUSIC,music
+3 day ka forecast kya hai,what is the 3 day forecast,GET_WEATHER,weather
+greenville sc se new york city kitni door hai,how far from greenville sc to new york city,GET_DISTANCE,navigation
+mere timer me aur 30 seconds add karen .,Add 30 more seconds to my timer .,ADD_TIME_TIMER,timer
+Aaj raat sunset kab he,When is sunset tonight,GET_SUNSET,weather
+apko alarm ko 1 : 30 me badalna chahiye,you should change the alarm to 1 : 30,UPDATE_ALARM,alarm
+kal ka sunrise time,Sunrise time tomorrow,GET_SUNRISE,weather
+Warm up timer ke length ko update karne ki zarurat hai,Warm up timer length needs updating .,UPDATE_TIMER,timer
+mujhe aaj kaam ke baad cat food khareedne ke liye yaad dilaen .,Remind me to buy cat food after work today .,CREATE_REMINDER,reminder
+agar mai shaam 5 baje nikalta hu to san jose pahunchne me sabse tez raasta konsa hoga,what is the fastest route to get to san jose if i leave at 5 pm,GET_DIRECTIONS,navigation
+Wednesday ko 5 pm ke liye ek alarm set karen,Set an alarm for Wednesday at 5 pm,CREATE_ALARM,alarm
+please kya aap abhi Mozart ko rok sakte hai ?,Could you please pause Mozart now ?,PAUSE_MUSIC,music
+alarm ko roko,"alarm , stop",SILENCE_ALARM,alarm
+is song ko favorite ke roop me mark kare,Mark this song as a favorite,LIKE_MUSIC,music
+"Kya mai Matt Redman dwara 10,000 reasons sun sakta hu?","Can I listen to 10 , 000 reasons by Matt Redman ?",PLAY_MUSIC,music
+Mujhe kal subah ke liye alarm add karna hai,I need to add an alarm for tomorrow morning,CREATE_ALARM,alarm
+mere timer me 30 seconds add karen,Add 30 seconds to my timer .,ADD_TIME_TIMER,timer
+please subah 5 baje ka alarm set kare,Please set an alarm at 5 am,CREATE_ALARM,alarm
+25 minutes ke liye timer set kare,Set a timer for 25 minutes,CREATE_TIMER,timer
+alarm ko 7:30 ko change kar do,Change the alarm to 7 : 30,UPDATE_ALARM,alarm
+timer se 5 mins ghata dijiye,take out 5 mins to timer,SUBTRACT_TIME_TIMER,timer
+last song ko favorites me add karo.,Add the last song to favorites .,ADD_TO_PLAYLIST_MUSIC,music
+"Kale ko message kare ki , women groups ke meetup ke liye travel ki arrangements kare","Send message to Kale , make travel arrangements for women groups meetup",SEND_MESSAGE,messaging
+Muje kis time par nikalna chahiye,What time should I leave,GET_ESTIMATED_DEPARTURE,navigation
+aj raat london mei karne ke liye chizein,Things to do in London tonight,GET_EVENT,event
+is monday Portugal me mousam kaisa rahega ?,What will the weather be doing this Monday in Portugal ?,GET_WEATHER,weather
+Agar me 15 minutes me nikalta hu to muje Chicago tak pohochne me kitna time lagega?,How long will it take me to get to Chicago if I leave in 15 minutes ?,GET_ESTIMATED_DURATION,navigation
+Please sabhi alarms band kardo,Shut of all alarms please,SILENCE_ALARM,alarm
+Unko kuch smooth jazz sunne ka man karta he .,They feel like listening to some smooth jazz .,PLAY_MUSIC,music
+kya barf ke wajah se mere subah ki drive ke liye raste band hogaye hai,Has the snow closed the roads for my morning drive,GET_INFO_ROAD_CONDITION,navigation
+agle hafte Orlando me Santa ke pictures,Santa pictures in Orlando next week,GET_EVENT,event
+Mai Kiss music sunna chahta hu,I want to hear Kiss music,PLAY_MUSIC,music
+Please is playlist me Justin Bieber ke songs ko skip kare,Please skip the Justin Bieber songs in this playlist,REMOVE_FROM_PLAYLIST_MUSIC,music
+please band karo,please turn off,SILENCE_ALARM,alarm
+kitna samai bakhi hai,how much time left,GET_TIMER,timer
+Kya 180 me abhi koi raffic delay he,are there any traffic delay ' s in 180 right now,GET_INFO_TRAFFIC,navigation
+kya ap traffic information de sakte hai,Can you provide traffic information,GET_INFO_TRAFFIC,navigation
+please do songs vaapis jaen,please go back two songs,PREVIOUS_TRACK_MUSIC,music
+waxing appointments ke liye mere pas kitne reminders hai ?,How many reminders do I have for waxing appointments ?,GET_REMINDER_AMOUNT,reminder
+OK mujhe samajh me aaya,OK I get it,SILENCE_ALARM,alarm
+mujhe car ko clean karne ke liye yaad dilayen,Remind me to clean the car .,CREATE_REMINDER,reminder
+alarm ko silent karo,Silence alarm,SILENCE_ALARM,alarm
+sabhi chooti hui chats batayen .,Relate all missed chats,GET_MESSAGE,messaging
+soft boiled eggs ke liye timer set kare,Set a timer for soft boiled eggs,CREATE_TIMER,timer
+please 10 minute ke liye snooze kare,Please snooze for 10 minutes,SNOOZE_ALARM,alarm
+sabhi repeating alarms layein,Get all repeating alarms,GET_ALARM,alarm
+kya mere pas kal ke liye koi reminder set hai?,Do I have any reminder set for tomorrow ?,GET_REMINDER,reminder
+kya route 49 par traffic ruk chuka hai,is traffic stopped on route 49,GET_INFO_TRAFFIC,navigation
+sun set kitne baje hota he,what time does the sun set,GET_SUNSET,weather
+Is weekend ko New Hampshire me Comedy acts,Comedy acts in New Hampshire this weekend,GET_EVENT,event
+agle track par jaayen,Skip to the next track,SKIP_TRACK_MUSIC,music
+please 4th july ki Midnight alarm .,Midnight on 4th July alarm please .,CREATE_ALARM,alarm
+Please brownies ke liye timer par lagne wale samay ko ghatakar 15 minutes karen,Please reduce the time on the timer for the brownies down to 15 minutes,UPDATE_TIMER,timer
+"Linda ko message kare : jald se jald yaha aao , thank you","Message Linda : come here as soon as possible , thank you",SEND_MESSAGE,messaging
+Is weekend ko Orlando me karne ke liye kya hai,What ' s there to do this weekend in Orlando,GET_EVENT,event
+Spotify ki playlist kholen,Open Spotify playlist,PLAY_MUSIC,music
+Mere sare music ko shuffle kare,Shuffle all of my music,START_SHUFFLE_MUSIC,music
+Kya aaj raat koi concert events he,Any concert events tonight,GET_EVENT,event
+Please 90s grunge ki ek playlist banao.,Please create a playlist of 90s grunge .,CREATE_PLAYLIST_MUSIC,music
+pichla gaana fir se play kare,play the last song again,PREVIOUS_TRACK_MUSIC,music
+"Sunday ko subha 6 baje nikalkar, Mai San Simeon me kab tak pahunchunga?","Leaving at 6 : 00 am on Sunday , when will I arrive in San Simeon ?",GET_ESTIMATED_ARRIVAL,navigation
+player me CD chalaye,play the CD in the player,PLAY_MUSIC,music
+top country ko bajao,Play top country,PLAY_MUSIC,music
+Please mere timer ko roke,Pause my timer please,PAUSE_TIMER,timer
+Kya muje apni sunscreen lani chahiye ?,Should I bring my sunscreen ?,GET_WEATHER,weather
+aj subah Fredericksburg pahuchne sabse fastest route traffic hit kare bagair kaunsa hai,What is the fasted route to get to Fredericksburg without hitting traffic this morning ?,GET_DIRECTIONS,navigation
+Please proofing timer ko rok de,Please pause proofing timer,PAUSE_TIMER,timer
+Sunday ke mausam ke baarey mein bataiye,Tell me about the weather on Sunday .,GET_WEATHER,weather
+mujhe mere chats dikhao,show me my chats,GET_MESSAGE,messaging
+usi samay ke liye timer ko phirse shuru kare,restart timer for the same time,RESTART_TIMER,timer
+Weekend ke liye Entertainment,Entertainment for the weekend,GET_EVENT,event
+Oahu ke island me events he,Events in the island of Oahu,GET_EVENT,event
+8 pm ko mera alarm lagaye,put my alarm at 8 pm,CREATE_ALARM,alarm
+jewelry party ke bare me reminder cancel karo,cancel the reminder about the jewelry party,DELETE_REMINDER,reminder
+subah 6 baje bajne ke liye alarm set kardo,Set an alarm to go off at 6 am,CREATE_ALARM,alarm
+kal ke liye shopping reminder me hand sanitizer ko add karen,Add hand sanitizer to the shopping reminder for tomorrow .,UPDATE_REMINDER_TODO,reminder
+Orlando me agle hafte mausam kaisa dikhne wala hai?,What is the weather going to look like next week in Orlando ?,GET_WEATHER,weather
+sarey alarms delete karo,delete all alarms,DELETE_ALARM,alarm
+is gaaney ko skip kare,skip this song,SKIP_TRACK_MUSIC,music
+Please mere bath timer se chutkaara paayen,Please get rid of my bath timer,DELETE_TIMER,timer
+Kal evening ke liye alarm set kare .,Set an alarm for tomorrow evening .,CREATE_ALARM,alarm
+is track ko Thumbs up de.,Thumb up on this track .,LIKE_MUSIC,music
+next week me karne wali cheeze bohot door nahi he,Things to do not too far away next week,GET_EVENT,event
+song ko rok do,pause song,PAUSE_MUSIC,music
+Please kya aap mujhe aaj subha ke liye traffic report desakte hai,Can you give me a traffic report for this morning please,GET_INFO_TRAFFIC,navigation
+timer ko delete kare,delete timer .,DELETE_TIMER,timer
+JB ko message kare aur puche ki usne is baare me suna he ki use job mili he ya nahi,Message JB and ask if she ' s heard anything about whether she got the job,SEND_MESSAGE,messaging
+kya u . s . 23 par traffic halka hai,is the traffic on u . s . 23 light,GET_INFO_TRAFFIC,navigation
+Mere timer ko delete kare,Delete my timer,DELETE_TIMER,timer
+Springfield tak pahunchne me kitna samay lagega ?,How long does it take to get to Springfield ?,GET_ESTIMATED_DURATION,navigation
+Kya ye aaj raat freezing se niche gir jayega,Will it drop below freezing tonight,GET_WEATHER,weather
+pehle workout timer ko unpause karen,Unpause the first workout timer,RESUME_TIMER,timer
+Connie ke us message ka answer dene ki zarurat he,Need to answer that message from Connie,SEND_MESSAGE,messaging
+subah 6 baje ke liye alarm set karo,Set an alarm for 6 am,CREATE_ALARM,alarm
+is hafte sabse thanda din konsa rahega,What will be the coolest day this week,GET_WEATHER,weather
+Mere school run ke alarm ko modify kare please.,Modify my school run alarm please .,UPDATE_ALARM,alarm
+ye song ko rokey .,Pause this song .,PAUSE_MUSIC,music
+channel ko change kare,change the channel,PLAY_MUSIC,music
+Please timer ko pause kare.,Please pause the timer .,PAUSE_TIMER,timer
+alarm ko 2 ghanton me badal do,Change the alarm to 2 hours,UPDATE_ALARM,alarm
+kitna time bacha hai,How much time is left,GET_TIMER,timer
+hamara lunch reminder kitne baje ke liye set hai?,What time is our lunch reminder set for ?,GET_REMINDER_DATE_TIME,reminder
+NY aur LA ke beech ka distance kya hai,What ' s the distance between NY and LA,GET_DISTANCE,navigation
+mujhe ek week ke liye subah 6 baje ke liye repeating alarm de,Give me a repeating alarm for 6 am for a week,CREATE_ALARM,alarm
+pehle ke sabhi alarms set ko delete kare.,Delete all previous alarms set .,DELETE_ALARM,alarm
+Ek ghante ke liye snooze kare,Snooze for an hour,SNOOZE_ALARM,alarm
+snooze ku dabaye,hit snooze,SNOOZE_ALARM,alarm
+agle five songs ko shuffle kardo,Shuffle next five songs,START_SHUFFLE_MUSIC,music
+message ko reject kardo,reject message,IGNORE_MESSAGE,messaging
+sarey alarms abolish kare jo maine banaye hai,abolish all alarms that I have made,DELETE_ALARM,alarm
+Lexy se pucho ki work ke paas road ke conditions kaise hai,Ask Lexy what the road conditions are around work .,SEND_MESSAGE,messaging
+phoenix mei dallas,Phoenix to dallas,GET_DIRECTIONS,navigation
+kya ap timer ko badal sakte hai please,Will you please amend the timer,UPDATE_TIMER,timer
+kya aap please Spotify par Coldplay play karoge?,Will you please play Coldplay on Spotify ?,PLAY_MUSIC,music
+alarm ko band kar do,turn off alarm,SILENCE_ALARM,alarm
+Please Top 40s ke music please,Please Top 40s music please,PLAY_MUSIC,music
+bed time ka alarm kab hai?,When is bed time alarm ?,GET_ALARM,alarm
+"maine landscaper ko nikaal diya hai, aap sabhi landscaping ke reminders hata sakte hai","i fired the landscaper , you can delete all landscaping reminders",DELETE_REMINDER,reminder
+laundry ko mere chores ke reminder me add kare.,Add laundry to my chores reminder .,UPDATE_REMINDER_TODO,reminder
+music ko rokein,Stop the music,STOP_MUSIC,music
+Mujhe timer ko 30 seconds tak kam karne ki zaroorat hai,I need to decrease the timer by 30 seconds,SUBTRACT_TIME_TIMER,timer
+Catey ke message ko laugh react de,laugh react to Catey ' s message,REACT_MESSAGE,messaging
+Madonna ka frozen,Madonna ' s frozen,PLAY_MUSIC,music
+kya traffic Columbus se Detroit jaa raha hai,is there traffic going to Columbus from Detroit,GET_INFO_TRAFFIC,navigation
+kia Unicorns Group ne aaj koi texts bheja ?,Did the Unicorns Group send any texts today ?,GET_MESSAGE,messaging
+Kya bahar windy hone wala he,Is it going to be windy out,GET_WEATHER,weather
+shaam ko 9:03 ke liye alarm banayen,Create alarm for 9 : 03 in the evening,CREATE_ALARM,alarm
+alarm ko band karo,Shut off the alarm,SILENCE_ALARM,alarm
+kya is Thursday koi events hai,any events this Thursday,GET_EVENT,event
+ankara turkey me temp kya he,what is the temp in ankara turkey,GET_WEATHER,weather
+timer se 10 minutes nikale,take 10 minutes off the timer,SUBTRACT_TIME_TIMER,timer
+mere pas timer par kitna samay bacha hai,how long do i have left on the timer,GET_TIMER,timer
+music ko band karo,stop the music,STOP_MUSIC,music
+is afternoon par muje Jashele ko visit karne ke liye remind karaye.,Remind me to visit Jashele this afternoon .,CREATE_REMINDER,reminder
+us gaaney ko dobara play kare,Play that song again,REPLAY_MUSIC,music
+30 minutes ke liye mera timer set karen,Set my timer for 30 minutes,CREATE_TIMER,timer
+halki traffic wale koi aur raaste,Any other routes with light traffic,UPDATE_DIRECTIONS,navigation
+Chicago aur Peoria Illinois ke beech ka distance kya he,What is the distance between Chicago and Peoria Illinois,GET_DISTANCE,navigation
+is month kis type ke Christmas events ho rahe he,What type of Christmas events are taking place this month,GET_EVENT,event
+mujhe monday dopaher 12 baje yaad dilaye ke mera clinical work due hai,Remind me that my clinical paperwork is due on Monday at 12 pm .,CREATE_REMINDER,reminder
+kya koi showers aane wale hai ?,Will there be any showers coming up ?,GET_WEATHER,weather
+mujhe us gaane ko phir se sunne do.,Let me listen to that song again .,REPLAY_MUSIC,music
+alarm set kare 3 am ke liye aur fir 8pm ke liye,set my alarm for 3 am and then 8 pm,CREATE_ALARM,alarm
+mujhe 5 minutes ye dekhne ke liye timer set kare ki kya me abhi bhi same speed se run kar raha hun.,Set timer for 5 minutes to see if I can still run the same speed .,CREATE_TIMER,timer
+active alarms dikhaen,show the active alarms,GET_ALARM,alarm
+Me last song firse sunna chahta hu,I want to listen to the last song again,PREVIOUS_TRACK_MUSIC,music
+kya mujhe aj winter coat pehnna chahiye,Should I wear my winter coat,GET_WEATHER,weather
+Doctor ke sath appoinment ke liye subah 10 baje alarm entry create kare,Create an alarm entry at 10 am appointment with doctor,CREATE_ALARM,alarm
+is alarm ko dopahar 3 baje tak snooze kare,Snooze this alarm until 3 pm,SNOOZE_ALARM,alarm
+Please mujhe Monday Friday par dopahar ko lunch ko jaane ke liye yaad dilaane ke liye ek reminder set karen.,Please set a reminder for noon on Monday Friday to remind me to go to lunch .,CREATE_REMINDER,reminder
+Muje Saturday ke din wedding gift lene ke liye remind karaye,Remind me find wedding gift on Saturday,CREATE_REMINDER,reminder
+subah 4 baje ke liye alarm set kardo,Set alarm for 4 am,CREATE_ALARM,alarm
+Hollywood se Sacramento kitni door he,how far is Hollywood to Sacramento,GET_DISTANCE,navigation
+kya ap is track ko thumbs up de sakte hai ?,Can you give this track a thumbs up ?,LIKE_MUSIC,music
+"mera alarm 2 : 00 am par set kare , please","Set my alarm to 2 : 00 am , please .",CREATE_ALARM,alarm
+kya aaj Berry Hill me road construction chal raha hai,Is there road construction going on in Berry Hill today,GET_INFO_TRAFFIC,navigation
+Muje Adele 25 ko Spotify par sun ne de.,Let me hear Adele 25 on Spotify .,PLAY_MUSIC,music
+dawn kab hai,When is dawn,GET_SUNRISE,weather
+Is bumper se bumper traffic ko paar karne ke liye mujhe 36 par kitni door jana hoga,How far do I have to go on 36 to get past this Bumper to Bumper traffic,GET_INFO_TRAFFIC,navigation
+kya koi cool exhibits hai jo mai is weekend me jaa sakta hoon,Are there any cool exhibits I can go to this weekend,GET_EVENT,event
+timer ko 5 minutes tak short kare,shorten timer by 5 minutes,SUBTRACT_TIME_TIMER,timer
+"han , han mai apku sun raha hoon","Yeah , yeah I hear you",SILENCE_ALARM,alarm
+alarm kitne baje ke liye set hai,what time is the alarm set for,GET_ALARM,alarm
+Kya aap abhi mera last alarm cancel karna chahte he,need you to cancel my last alarm right now,DELETE_ALARM,alarm
+10 minutes ke liye timer set kare aur har minute ke baad awaz kare,Set a timer for 10 minutes and make a sound after each minute,CREATE_TIMER,timer
+Kal mere grorcery order ko pick up karne ke mere reminder ko delete kare .,Delete my reminder for picking up my grorcery order tomorrow .,DELETE_REMINDER,reminder
+Kya aap mere next alarm ko badal sakte he please.,Can you alter my next alarm please .,UPDATE_ALARM,alarm
+Kim ko message karo aur pucho ke when she will get here .,Message Kim asking her when she will get here .,SEND_MESSAGE,messaging
+kya maine aaj ke liye koi reminders set kiye hai ?,Did I set any reminders for today ?,GET_REMINDER,reminder
+please mere chat requests ko kholen,please open my chat requests,GET_MESSAGE,messaging
+please ringing ko band kare,Please stop ringing,SILENCE_ALARM,alarm
+midday nap ke timer ko chod den ; yeh nahi hone wala hai .,Drop the midday nap timer ; it ' s not gonna happen .,DELETE_TIMER,timer
+r & b ke music ko bajao,Play r & b music,PLAY_MUSIC,music
+Kya aaj mujhe raincoat ki zaroorat hai ?,Do I need a raincoat today ?,GET_WEATHER,weather
+Kya aaj raat baarish hogi?,Will it rain tonight ?,GET_WEATHER,weather
+90s ka station khojen,find the 90s station,PLAY_MUSIC,music
+Please John ko message bheje ki I will call him tomorrow .,Please send John a message that I will call him tomorrow .,SEND_MESSAGE,messaging
+"2 PM ke liye alarm , please","Alarm for 2 PM , please",CREATE_ALARM,alarm
+Aaj raat sun set kab hoga,What time will the sun set tonight,GET_SUNSET,weather
+gaana phir se suno,listen to song again,REPLAY_MUSIC,music
+Kya abhi baarish horahi hai?,Is it raining right now ?,GET_WEATHER,weather
+mai chahta hoon ke tum sarey timers cancel kardo,I need you to cancel all timers,DELETE_TIMER,timer
+kya aap agle hafte ke liye mere paas maujood sabhi reminders laa sakte hai?,Can you bring up all the reminders I have for next week ?,GET_REMINDER,reminder
+mujhe batao ki agar mai State Rd 40 leta hoon to mai Palmento me kis waqt pahunchunga ?,Tell me what time I would arrive in Palmento if I took State Rd 40 ?,GET_ESTIMATED_ARRIVAL,navigation
+kitne seconds baaki hai,How many seconds are left,GET_TIMER,timer
+timer ko resume kare,resume the timer,RESUME_TIMER,timer
+alarms ko radd kardo,Cancel alarms,DELETE_ALARM,alarm
+Please Ham ke track ko is category me add kare.,Please add Ham ' s track to this category .,ADD_TO_PLAYLIST_MUSIC,music
+please Wanda ko bataen ki library Friday ko ek ghanta pehle band ho rahi hai,Please let Wanda know that the library is closing an hour early on Friday,SEND_MESSAGE,messaging
+spotify ko mera default music app banao,make spotify the my default music app,SET_DEFAULT_PROVIDER_MUSIC,music
+Jack ko message karo ki I won ' t be at the shop on time.,message Jack I won ' t be at the shop on time .,SEND_MESSAGE,messaging
+sunrise ka time kya he,what time is sunrise,GET_SUNRISE,weather
+mere liye kal ki weather report padhe,Read me tomorrow ' s weather report,GET_WEATHER,weather
+softball group chat par message dikahye,Show messages on softball group chat,GET_MESSAGE,messaging
+Me janna chahta hu ki kya me aaj 95 par koi traffic hit karne ja raha hu,I want to know if I am going to hit any traffic on 95 today,GET_INFO_TRAFFIC,navigation
+grand haven ke liye abhi mera eta kya he,what ' s my eta to grand haven right now,GET_ESTIMATED_ARRIVAL,navigation
+"mere pas jo work meeting ke reminders hai, unhe mondays ko 5 baje se mondays ko 9 baje me badalne ki zarurat hai.","The work meeting reminders I have , they need to change from mondays at 5 to mondays at 9 .",UPDATE_REMINDER_DATE_TIME,reminder
+warren mei current road conditions kya hai,What are the current road conditions in Warren,GET_INFO_ROAD_CONDITION,navigation
+please timer phir se shuru kare,please resume timer again,RESUME_TIMER,timer
+John ke last Whatsapp me Mad face wala react aaya .,Mad face react to John ' s last Whatsapp,REACT_MESSAGE,messaging
+Kal subah 6 baje ke liye alarm set kare,Set an alarm for 6 am tomorrow,CREATE_ALARM,alarm
+Kya aap us message ko ignore kar sakte he,could you ignore that message,IGNORE_MESSAGE,messaging
+Mera alarm bajne me kitna samay baaki hai,how much time before my alarm goes off,GET_ALARM,alarm
+aakhri gaana phir se sune,Listen to the last song again,REPLAY_MUSIC,music
+Please last song par wapas jaaen,Please go back to the last song,PREVIOUS_TRACK_MUSIC,music
+Sunday ka weather,Weather on Sunday,GET_WEATHER,weather
+humko kitna snow milne wala he ?,How much snow will we get ?,GET_WEATHER,weather
+Mere current timer ko rok do,Pause my current timer,PAUSE_TIMER,timer
+Wednesday ko raat 10 baje ka alarm set kare .,Set the alarm for Wednesday at 10 pm .,CREATE_ALARM,alarm
+kya tha aaj ka zyada temperature ?,What was today ' s high temperature ?,GET_WEATHER,weather
+wo toofan st se dur kaha ghum rahe hai,where is they detouring off storm st,GET_INFO_TRAFFIC,navigation
+sunrise ka samay kya hai,what time is sunrise,GET_SUNRISE,weather
+Is weekend ko brownsville me konse music event hai,what music event is this weekend in brownsville,GET_EVENT,event
+mujhe mera birth control lene ke liye sham 7 baje yaad dilayen,Remind me to take my birth control at 7 pm .,CREATE_REMINDER,reminder
+mujhe bataye ki family chat me konse naye messages hai,Let me know what new messages are in the family chat,GET_MESSAGE,messaging
+kya aap us station ko mere favorites me add karsakte hai?,Would you add that station to my favorites ?,ADD_TO_PLAYLIST_MUSIC,music
+mujhe chicago se new york city tak drive karne mei kitni der lagegi,how long will it take me to drive to new york city from chicago,GET_ESTIMATED_DURATION,navigation
+kya bhari baarish ne baad paida ki hai,Has heavy rains produced flooding,GET_INFO_ROAD_CONDITION,navigation
+skip karo please,"Skip , please",SKIP_TRACK_MUSIC,music
+Is song ko dislike kare,Dislike this song,DISLIKE_MUSIC,music
+ek timer set karo,set a timer,CREATE_TIMER,timer
+doctor ke appointment ke sarey reminder laiye,Get all reminders for Doctor appointments,GET_REMINDER,reminder
+songs ko random order me bajao,play songs in random order,START_SHUFFLE_MUSIC,music
+Olivia ko lene ke liye reminder cancel kare .,Cancel reminder to pick up Olivia .,DELETE_REMINDER,reminder
+agle track par jaayen.,Skip to the next track .,SKIP_TRACK_MUSIC,music
+"hum 90s music sunna chahte hai , please","We want to hear 90s music , please .",PLAY_MUSIC,music
+okay is track ko band karo,"Okay , stop this track",STOP_MUSIC,music
+Adam Lambert ko play kare,Play Adam Lambert,PLAY_MUSIC,music
+mujhe 24th ke pehle David ko uska letter dene ke liye yaad dilaye,Remind me to give David his letter before the 24th .,CREATE_REMINDER,reminder
+Kya mexico ki gulf me koi tropical storms he ?,Are there any tropical storms in the Gulf of Mexico ?,GET_WEATHER,weather
+em ko is weekend ke liye weather bataye,Tell em the weather for this weekend .,GET_WEATHER,weather
+aj raat Denver mei karne ke liye kya hai,What is there to do in Denver tonight,GET_EVENT,event
+Mere pas aaj ke liye kitne reminders he?,How many reminders do I have for today ?,GET_REMINDER_AMOUNT,reminder
+Please Praise and Worship group ko video message bhejo,Please send a video message to the Praise and Worship group,SEND_MESSAGE,messaging
+is song ko skip kare please,Skip this song please,SKIP_TRACK_MUSIC,music
+Kal ke liye alarms set kare,set 2 alarms for tomorrow,CREATE_ALARM,alarm
+Is song ko loop me play kare .,Play this song in a loop .,LOOP_MUSIC,music
+Kya aaj weather thik he?,Is the weather fine today ?,GET_WEATHER,weather
+kya aap kal mujhe mere reminder ka location dilayenge?,Would you get me the location of my reminder tomorrow ?,GET_REMINDER_LOCATION,reminder
+Muje ek din pehle Kyle ke doctor ki appointment ke barey me remind karaye,Remind me one day before Kyle ' s doctor ' s appointment,CREATE_REMINDER,reminder
+Timer ko stop kare,timer stop,PAUSE_TIMER,timer
+Mere sabhi alarms nikaal do,Remove all my alarms,DELETE_ALARM,alarm
+Please alarm band kardo.,Please turn off the alarm .,SILENCE_ALARM,alarm
+Mujhe Peter ko ek message bhejne ki zaroorat hai.,I need to send a message to Peter .,SEND_MESSAGE,messaging
+spotify par is gaane ko skip karo,skip this song on spotify,SKIP_TRACK_MUSIC,music
+5 minutes ka time,time 5 minutes,CREATE_TIMER,timer
+is ganey ko dobara mat chalaiye,Don ' t play this song again .,REMOVE_FROM_PLAYLIST_MUSIC,music
+Aaj raat mujhe kutte ka khaana khareedne ke liye yaad dilaayen.,Remind me to buy dog food tonight .,CREATE_REMINDER,reminder
+usher ka slow jams bajaye,play slow jams by usher,PLAY_MUSIC,music
+Kuch rock bajaye,Play some rock,PLAY_MUSIC,music
+London me is Friday ke baare me forecast kya kehta hai?,What does the forecast say about this Friday in London ?,GET_WEATHER,weather
+New Years Eve ke liye best parties aur Orlando me koi \\nhai,Best parties for New Years Eve and are any in Orlando,GET_EVENT,event
+"Brent ko gift bhejne ka mera reminder delete kare , yah pehle hi kia ja chuka hai","Delete my reminder to send a gift to Brent , it ' s already done",DELETE_REMINDER,reminder
+Kya mujhe aaj sunscreen lagaana chahiye?,Should I put sunscreen on today ?,GET_WEATHER,weather
+LA me Women march,LA Women march,GET_EVENT,event
+aaj humidity kya hai,what is the humidity today,GET_WEATHER,weather
+"mai movie ke liye waqt par aana chahta hoon , kya ap sham 4 baje se sham 3 baje tak reminder update kar sakte hai ?","I want to be on time for the movie , can you update the reminder from 4 pm to 3 pm ?",UPDATE_REMINDER_DATE_TIME,reminder
+mujhe bataye ki mausam kaisa hai,Tell me what the weather is doing,GET_WEATHER,weather
+Me 30 minute ka timer set karna chahta hu.,I want to set a 30 minute timer .,CREATE_TIMER,timer
+mujhe boliye jab 8 : 30 honge,Let me know when it ' s 8 : 30,CREATE_ALARM,alarm
+forecast me koi ole hai ?,Any hail in the forecast ?,GET_WEATHER,weather
+wo pichle gaaney ko repeat kariye,Repeat that last song .,PREVIOUS_TRACK_MUSIC,music
+kya aap is gaaney ko mere classic rock ki playlist mein add karsakte hai ?,Can you add this song to my classic rock playlist ?,ADD_TO_PLAYLIST_MUSIC,music
+"us album ko shuffle karo , kya ap karenge ?","Shuffle that album , will you ?",START_SHUFFLE_MUSIC,music
+Is Groundhog day ke liye forecast kaisa dikhra raha hai?,How ' s the forecast looking for this Groundhog Day ?,GET_WEATHER,weather
+timer ko restart kare,restart the timer,RESTART_TIMER,timer
+timer me aur 5 minutes add karen,add another 5 minutes to the timer,ADD_TIME_TIMER,timer
+Please alarm ko snooze kare,Please snooze alarm,SNOOZE_ALARM,alarm
+mere agle 2 reminders cancel kare,cancel my next 2 reminders,DELETE_REMINDER,reminder
+Please last song ko dohraaen,Please repeat last song,LOOP_MUSIC,music
+Is song ko phir se mat bajao.,Do not play this song again .,REMOVE_FROM_PLAYLIST_MUSIC,music
+9 hours ke liye timer set kare,Set timer for 9 hours,CREATE_TIMER,timer
+Friday ko lunch ke liye shakes banane ka alert hataiye,Remove the alert to make shakes for lunch on Friday .,DELETE_REMINDER,reminder
+Peter ko message karo ki aapka din kaise beeta ?,message Peter how was your day ?,SEND_MESSAGE,messaging
+Aab first song ko mat bajaiye,Don ' t play the first song anymore .,DISLIKE_MUSIC,music
+Staten Island me aaj raat kya hone wala hai,what ' s going on in Staten Island tonight,GET_EVENT,event
+last song ko phirse bajao,repeat the last song,PREVIOUS_TRACK_MUSIC,music
+holiday ke Free events,Free holiday events,GET_EVENT,event
+Tuesday ke bajaaye mujhe meri dentist appointment ke baare me monday par yaad dilaayen,remind me about my dentist appointment on monday instead of tuesday,UPDATE_REMINDER_DATE_TIME,reminder
+Aaj subah sunrise kab hua tha,What time was sunrise this morning,GET_SUNRISE,weather
+30 minutes ke liye ek timer set kare,Set a timer for 30 minutes,CREATE_TIMER,timer
+sabhi timers delete kare,delete all timers,DELETE_TIMER,timer
+kya aap mere alarm ko aur 5 minute ke liye snooze karsakte hai ?,Can you snooze my alarm for 5 more minutes ?,SNOOZE_ALARM,alarm
+mai Sugar Land ke sadak se jaldi Houston kaise pahunch sakta hoon,How can i get to Houston quickly by road from Sugar Land,GET_DIRECTIONS,navigation
+kya pants ya shorts pehanna sabse acha hoga,Would it be best to wear pants or shorts,GET_WEATHER,weather
+agle song par jaaen .,Skip to the next song .,SKIP_TRACK_MUSIC,music
+is Sunday ka weather kesa he?,What ' s the weather like this Sunday ?,GET_WEATHER,weather
+sleep playlist shuru se shuru hogayi,sleep playlist started from the beginning,REPLAY_MUSIC,music
+shaanth,Quiet,SILENCE_ALARM,alarm
+mujhe kal Melbourne me karne ke liye cheezen dikhaen,Show me things to do in Melbourne tomorrow,GET_EVENT,event
+mere timer ko 10 minutes me badle,Change my timer to 10 minutes,UPDATE_TIMER,timer
+Pandora par best workout station bajao,Play the best workout station on Pandora,PLAY_MUSIC,music
+Jill se pucho ki kya wo is weekend par drunk hona pasand karegi .,ask Jill if she fancies getting drunk this weekend .,SEND_MESSAGE,messaging
+is playlist ka playback shuffle kare,Shuffle playback of this playlist,START_SHUFFLE_MUSIC,music
+mujhe 5 : 30 pm ko dinner shuru karne ke liye yaad dilayen,remind me to start dinner at 5 : 30 pm,CREATE_REMINDER,reminder
+naya SMS shuru karo,Start new SMS,SEND_MESSAGE,messaging
+sabhi alarms ko dikhao,Show all alarms,GET_ALARM,alarm
+kya aap do timers start kar sakte hai,Could you start up two timers,CREATE_TIMER,timer
+kya aaj I 75 par koi lane band hai,Are there any lane closures on I 75 today,GET_INFO_TRAFFIC,navigation
+is hafte ke liye mere pas kitne reminders hai?,How many reminders do I have for this week ?,GET_REMINDER_AMOUNT,reminder
+mujhe 7 baje uthao,wake me up at 7,CREATE_ALARM,alarm
+Kitne reminders set he ?,How many reminders are set ?,GET_REMINDER_AMOUNT,reminder
+ek video message bhejen,Send a video message,SEND_MESSAGE,messaging
+agley 10 din tak ke liye forecast kya hai,What ' s the forecast for the next 10 days ?,GET_WEATHER,weather
+Muje kal grocery shopping se pehle gas lene ke liye remind karaye,Remind me to get gas before grocery shopping tomorrow,CREATE_REMINDER,reminder
+Please mere liye kuch hip hop music bajaye,play me some hip hop music please,PLAY_MUSIC,music
+10 minutes ke liye alarm ko snooze kare,Snooze the alarm for 10 minutes,SNOOZE_ALARM,alarm
+alarm band kare,Turn off the alarm .,SILENCE_ALARM,alarm
+Aaj raat 8 pm ke baad ke mere reminders ki list muje de,Give me a list of the reminders I have after 8 PM tonight .,GET_REMINDER,reminder
+aj raat kitni buri traffic hai,how bad is the traffic tonight,GET_INFO_TRAFFIC,navigation
+avon pahuchne kitni der,How long to get to Avon,GET_ESTIMATED_DURATION,navigation
+kya aap body like a backroad bajaa sakte hai,Can you play body like a backroad,PLAY_MUSIC,music
+Kya mere drive ke raaste me koi accident hua he,Is there any accident ts on my drive,GET_INFO_TRAFFIC,navigation
+coffee timer dikhaen,Show the coffee timer,GET_TIMER,timer
+is maheene aane wale New movies,New movies coming out this month,GET_EVENT,event
+monday ko konse alarms hai?,What alarms are there on Monday ?,GET_ALARM,alarm
+mera timer set karo,Set my timer,CREATE_TIMER,timer
+Daniel ko message bhejkar yaad dilao ki uske hisse ka rent abhi dena baaki hai,Send a message to Daniel reminding him that his part of the rent is due,SEND_MESSAGE,messaging
+aaj raat 6 baje ke liye alarm set karen,set alarm for 6 pm tonight,CREATE_ALARM,alarm
+alarms set kare jo every Saturday at 3 pm and 4 pm ko repeat hogi,Set alarms that repeat every Saturday at 3 pm and 4 pm,CREATE_ALARM,alarm
+Kal ke liye mera reminder konsi location par set hai ?,What location is my reminder set for tomorrow ?,GET_REMINDER_LOCATION,reminder
+snooze karo,snooze,SNOOZE_ALARM,alarm
+is weekend ko movie reminder delete karo,Delete movie reminder this weekend .,DELETE_REMINDER,reminder
+kya kal baarish hone wali hai ?,Is it going to rain tomorrow ?,GET_WEATHER,weather
+kya Positive Thoughts ki chat se haal hee me koi message aaya hai ?,Positive Thoughts chat messaged lately ?,GET_MESSAGE,messaging
+"Please , mere liye is song ko start kare","Start this song over for me , please",REPLAY_MUSIC,music
+Muje mere newest texts dikhaye,Find me my newest texts,GET_MESSAGE,messaging
+is weekend par weather kesa hoha?,What will the weather be like this weekend ?,GET_WEATHER,weather
+mere liye timer ko shuru karo,Start the timer for me,CREATE_TIMER,timer
+1 pm ke liye alarm set kare,Set an alarm for 1 pm,CREATE_ALARM,alarm
+the Eagles ke sabse ache songs bajao,Play the best songs by the Eagles,PLAY_MUSIC,music
+agley mahiney Vegan food festival,Vegan food festival next month,GET_EVENT,event
+Alinson ko message bheje yah puchne ke liye if she can pick me up tonight to go to the concert together,Send a message to Alison to ask if she can pick me up tonight to go to the concert together .,SEND_MESSAGE,messaging
+kya agle hafte Kentucky me kuch mazedar horaha hai,Is there anything fun happening in Kentucky next week,GET_EVENT,event
+is weekend Orlando me Wine festival he,Wine festival in Orlando this weekend,GET_EVENT,event
+thoda blues sangeet bajao,Play some blues music .,PLAY_MUSIC,music
+mera workout phir se shuru karo,Start my workout again,RESTART_TIMER,timer
+Kya aaj ka din sunny hone wala he ?,is it going to be sunny today ?,GET_WEATHER,weather
+aaj subah mera commute kaisa hai,How is my commute this morning,GET_INFO_TRAFFIC,navigation
+is song ko like karein,Thumbs up this song,LIKE_MUSIC,music
+Alarm ko badal kar 10:30 baje ka karne ki zarurat he,Gonna need that alarm changed to 10 : 30,UPDATE_ALARM,alarm
+timer mei 5 minuter aur add kare,add 5 more minutes to the timer,ADD_TIME_TIMER,timer
+timer ko reser karo,reset timer,RESTART_TIMER,timer
+chup raho,Shut up,SILENCE_ALARM,alarm
+kya aap flooring company ke liye reminder ko move karsakte hai aaj se saturday ke liye,Can you move the reminder for the flooring company from today to Saturday ?,UPDATE_REMINDER_DATE_TIME,reminder
+please mai mere chat requests dekhna chahta hu,i want to see my chat requests please,GET_MESSAGE,messaging
+seattle se portland tak drive ka waqt kitna hai,what is the drive time from seattle to portland,GET_ESTIMATED_DURATION,navigation
+Cuba me kitna hot hoga,how hot will it be in Cuba,GET_WEATHER,weather
+"Hame remind karaye ki book club ko next meeting me baked goods lane ki zarurat he , jo is weekend ke bajaye mahine me shaam 6 baje hoga.","Remind us that the book club needs to bring baked goods to the next meeting , which will be in a month at 6 PM instead of this weekend .",UPDATE_REMINDER_DATE_TIME,reminder
+mere situp timer mei 30 seconds jodein,Add 30 seconds to my situp timer,ADD_TIME_TIMER,timer
+Martin ke rehearsal ka reminder delete karo.,Delete the reminder for Martin ' s rehearsal .,DELETE_REMINDER,reminder
+current track ko dohraane ke liye set karen.,Set the current track to repeat .,LOOP_MUSIC,music
+mujhe jaanne ki zarurat hai ke maine aaj ke liye kitne reminders chode hai,I need to know how many reminders I have left for today,GET_REMINDER_AMOUNT,reminder
+kya Provo mei koi food tasting events hai,Are there any food tasting events in Provo,GET_EVENT,event
+Spotify par Madonna bajao,Play Madonna on Spotify,PLAY_MUSIC,music
+Mere paint group ke sath milne ke liye scheduled kiya hua mera next reminder kab he,When is my next reminder for getting together with my paint group scheduled for,GET_REMINDER_DATE_TIME,reminder
+kya mujhe 11 baje tak Kearney pahunchne ke liye subah 8 baje nikal ne me dair hogi,Will I be delayed leaving at 8 am to get to Kearney by 11,GET_ESTIMATED_ARRIVAL,navigation
+Cookie tasting parties,Cookie tasting parties,GET_EVENT,event
+kaam par jaate samay traffic ke liye 25 minutes ka timer set karen,set timer traffic through work 25 minutes,CREATE_TIMER,timer
+"please, shaam 5:30 baje ke liye ek alarm set karen","Set an alarm for 5 : 30 pm , please",CREATE_ALARM,alarm
+8 pm ko cell phone bill pay karne ka reminder set kare,Set a reminder to pay the cell phone bill at 8 pm,CREATE_REMINDER,reminder
+mere playlist # 4 ko play kare,Play my playlist # 4,PLAY_MUSIC,music
+mere sabhi timers ko rokde,Pause all of my timers,PAUSE_TIMER,timer
+kya traffic slow hai,is the traffic slow,GET_INFO_TRAFFIC,navigation
+20 minutes ke liye alarm ko snooze karen,Snooze alarm for 20 minutes,SNOOZE_ALARM,alarm
+Christmas crafts ke activities,Christmas crafts activities,GET_EVENT,event
+sun konse time set hone wala hai,What time is the sun going to set,GET_SUNSET,weather
+Aaj ke liye mere paas kul kitne reminders hai?,What is the total of reminders I have for today ?,GET_REMINDER_AMOUNT,reminder
+please mere chats dekhe,please look up my chats,GET_MESSAGE,messaging
+last song ko repeat kare.,Repeat the last song .,PREVIOUS_TRACK_MUSIC,music
+"please dudh , bread aur beer ki grocery shopping ke bare mei mere liye reminder lagaye","for my reminder about grocery shopping please at milk , bread and beer .",UPDATE_REMINDER_TODO,reminder
+ek happy song bajao,Play a happy song,PLAY_MUSIC,music
+Messages ko English group me se read kare,Read the messages from English group .,GET_MESSAGE,messaging
+school ke pehle din ke baare me mera reminder dikhao,Show my reminder about the first day of school .,GET_REMINDER,reminder
+Aaj baarish kitne baje honi chaiye,What time is it supposed to rain today,GET_WEATHER,weather
+phoenix me agli baarish kab hai,when is the next rain in phoenix,GET_WEATHER,weather
+30 seconds se count down,count down from 30 seconds,CREATE_TIMER,timer
+Kya aaj barf padegi?,Will there be snow today ?,GET_WEATHER,weather
+closer ko repeat karen,repeat closer,REPLAY_MUSIC,music
+christmas get together ke reminders ko delete kare kyunki tom waha nahi hoga,delete the reminders about the christmas get together since tom will not be there,DELETE_REMINDER,reminder
+Mai chahta hoon ki Ally ye picture dekhe,I'd like Ally to see this picture,SEND_MESSAGE,messaging
+chalo John ke liye ek video message shuru kare,let ' s start a video message for John then,SEND_MESSAGE,messaging
+Mai Broadway music sunna chahta hun,I want to listen to Broadway music,PLAY_MUSIC,music
+Please Subah 7 baje ke liye naya alarm banaye,please make new alarm for 7 am,CREATE_ALARM,alarm
+Aaj raat meri sister - in law ki dinner party ke baare me mere reminder ko hata do.,Delete my reminder about my sister - in - law ' s dinner party tonight .,DELETE_REMINDER,reminder
+Muje ab Laps name ka timer nahi chahiye,I no longer want the timer named Laps,DELETE_TIMER,timer
+mujhe last week ke sabhi reminders dikhao .,Show me all reminders from the last week .,GET_REMINDER,reminder
+Kal subah 9 baje Liam ki doctor ki appointment ke liye muje remind karaye.,Remind me of Liam ' s doctors appointment at 9 am tomorrow .,CREATE_REMINDER,reminder
+Jab tak me track par vapis nahi aa jata tab tak timer ko roke,Pause timer until I get back on the track,PAUSE_TIMER,timer
+week ke liye forecast kya he?,What ' s the forecast for the week ?,GET_WEATHER,weather
+is weekend ke liye mausam kaisa dikh raha hai.,What does the weather look like for this weekend .,GET_WEATHER,weather
+5 minute ke liye timer shuru kariye,start a timer for 5 minutes,CREATE_TIMER,timer
+aaj kitni sardi hogi,How cold will it be today,GET_WEATHER,weather
+jenny se pucho ki wo kya time par aayegi,ask jenny what time will she be arriving,SEND_MESSAGE,messaging
+Reminder ko coffee ke ek bagme se do me change kare,change the reminder from one bag of coffee to two,UPDATE_REMINDER_TODO,reminder
+alarm band karo,Switch off alarm,SILENCE_ALARM,alarm
+"Muje 7:00 baje tak Boston me rehna he , to muje kitne baje nikalna chahiye ?","I need to be in Boston by 7 : 00 , so what time do I need to leave ?",GET_ESTIMATED_DEPARTURE,navigation
+kya ap pandora par mere country playlist mei wo gaana add karenge ?,Can you add that song to my country playlist on pandora ?,ADD_TO_PLAYLIST_MUSIC,music
+agle track par jaayen,go to next track,SKIP_TRACK_MUSIC,music
+"electrician SSE ko message bhejo , kahaan hai wo .","Send a message to the electrician SSE , where is he .",SEND_MESSAGE,messaging
+mujhe 10 minutes ke liye ek naya timer set chahie .,I want a new timer set for 10 minutes .,CREATE_TIMER,timer
+current ganey ko loop kare,loop current song,LOOP_MUSIC,music
+kya mai apne dwara chune gaye artist ke music se ek channel bana sakta hu,can I create a channel with music from artist I select,CREATE_PLAYLIST_MUSIC,music
+Is hafte bacchaun ke liye holiday parties,Kid friendly holiday parties this week,GET_EVENT,event
+one forty - five ke liye alarm set kare,Set an alarm for one forty - five,CREATE_ALARM,alarm
+Christina ko text message se bolo ki how proud of her you are,Tell Christina how proud of her you are via text message,SEND_MESSAGE,messaging
+kya aj mere paas reminder hai ?,Do I have a reminder today ?,GET_REMINDER,reminder
+Kya aaj raat baarish hone wali hai?,is it gonna rain tonight ?,GET_WEATHER,weather
+is weekend par Los Angeles me konse music events ho rahe he,What music events are happening in Los Angeles this weekend,GET_EVENT,event
+mere timer par kitna samay bacha hai?,how much time left on my timer ?,GET_TIMER,timer
+repeat reminder ko set kare,set a repeat reminder,CREATE_REMINDER,reminder
+Muje alternative routes bataiye,Tell me alternative routes,UPDATE_DIRECTIONS,navigation
+is track ko Thumb up kare .,Thumb up this track .,LIKE_MUSIC,music
+90s ke grunge ki playlist banaye,Create a playlist of 90s grunge,CREATE_PLAYLIST_MUSIC,music
+kya beach ko jaane ke liye ye ek acha din hai ?,is it a good day to go to the beach ?,GET_WEATHER,weather
+Aur ek do ghante ke liye naya timer set karen,set new timer for another 2 hours,CREATE_TIMER,timer
+mere reminders ko pado,read my reminders,GET_REMINDER,reminder
+Kya hame coats chahiye,do we need coats,GET_WEATHER,weather
+Soundgarden Superunknown ka album bajao,Play the Soundgarden Superunknown album,PLAY_MUSIC,music
+please is gaane ko hamesha ke liye hata de,Please remove this song forever,REMOVE_FROM_PLAYLIST_MUSIC,music
+Abhi country music bajao.,Play country music right now .,PLAY_MUSIC,music
+Alarms create kare for 9 am and one for 5 pm,Create alarms for 9 am and one for 5 pm,CREATE_ALARM,alarm
+Aaj raat ke liye alarm set kare,Set an alarm for tonight .,CREATE_ALARM,alarm
+un albums ko shuffle karo please,"Shuffle those albums , please",START_SHUFFLE_MUSIC,music
+hamare event ki shuruaat se 20 minutes pehle park group ko water bottles aur snacks share karne ke liye lene ke liye yaad dilaye,remind the park group 20 minutes before the start of our event to bring a snack to share and water bottles,CREATE_REMINDER,reminder
+Kya is evening me snowing hone wali he?,Will it be snowing this evening ?,GET_WEATHER,weather
+joe ke weddingka reminder change kare 12 am se 12 pm ko,Please change the reminder about Joe ' s wedding to 12 pm instead of 12 am .,UPDATE_REMINDER_DATE_TIME,reminder
+please Spotify par Coldplay bajao !,"Play Coldplay on Spotify , please !",PLAY_MUSIC,music
+reminder kahan kehta hai ki birthday dinner kahan hai?,Where does the reminder say is the birthday dinner ?,GET_REMINDER_LOCATION,reminder
+Kya umbrella lena ek acha idea hai ya use ghar par hee chhodhna,Is it a good idea to bring an umbrella or leave it at home,GET_WEATHER,weather
+Mandy ko ye kehte hue message send kare ki muje aaj late kaam karna he.,Send a message to Mandy saying I have to work late today .,SEND_MESSAGE,messaging
+atlanta aur miami ke beech kitni doori hai,what is the distance between atlanta and miami,GET_DISTANCE,navigation
+mujhe aaj dopahar 3 baje mere car me oil badalne ke liye yad dilaen,Remind me to get the oil changed in my car today at 3 : 00 PM,CREATE_REMINDER,reminder
+lucy ki vet visit ka reminder kab hai,when is reminder for vet visit for Lucy,GET_REMINDER_DATE_TIME,reminder
+Denise ko message kare ki maine uska proposal suvikaar kar liya hai .,message Denise that I \u2019 ve accepted her proposal .,SEND_MESSAGE,messaging
+202 par koi flood cover area he ?,any flood cover area on 202 ?,GET_INFO_ROAD_CONDITION,navigation
+har wednesday ko subah 7 baje repeat hone ke liye alarm shuru kare,Start an alarm to repeat every Wednesday at 7 am .,CREATE_ALARM,alarm
+kya traffic clear hojayega,will the traffic clear up,GET_INFO_TRAFFIC,navigation
+sunset kab he,when is sunset,GET_SUNSET,weather
+20 min ke liye ek timer set karo,Set a timer for 20 min ?,CREATE_TIMER,timer
+breakfast ke liye alarm create kare,Create alarm for breakfast,CREATE_ALARM,alarm
+birthday dinner reminder kaha hai?,Where is the birthday dinner reminder ?,GET_REMINDER_LOCATION,reminder
+us song ko playlist se delete karde .,Delete that song from the playlist .,REMOVE_FROM_PLAYLIST_MUSIC,music
+next week ke liye mere gym reminder ko delete kare,Delete my gym reminder for next week .,DELETE_REMINDER,reminder
+kya aap mujhe raat 10 : 20 baje tak downtown pahunchne ke liye CA - 60 ke liye ek alternate route de sakte hai?,Can you give me an alternate route to the CA - 60 to get to downtown by 10 : 20 pm ?,UPDATE_DIRECTIONS,navigation
+kya mujhe sweatshirt chahiye,do i need a sweatshirt,GET_WEATHER,weather
+Kya aap Kal ke liye sabhi reminder ko cancel kar sakte he,can you cancel all reminders for tomorrow,DELETE_REMINDER,reminder
+timer ko phir se shuru karo,timer resume,RESUME_TIMER,timer
+ant appointment ke baare me mujhe yaad dilai,Remind me about ant appointment,CREATE_REMINDER,reminder
+"Is mahine Buffalo, NY me konse concerts aarahe hai","What concerts are coming to Buffalo , NY this month",GET_EVENT,event
+Please mere alarm ko snooze kijiye for 10 minutes,Please snooze my alarm for 10 minutes,SNOOZE_ALARM,alarm
+timer ko cancel kare,Cancel the timer,DELETE_TIMER,timer
+1990 ke top 10 songs ko bajao,Play the top 10 songs of 1990,PLAY_MUSIC,music
+Me highway par construction ko kese avoid kar sakta hu,How can I avoid the construction on the highway,GET_DIRECTIONS,navigation
+please sabhi purane timer hata do,please delete all old timer,DELETE_TIMER,timer
+Muje time par pohochne ke liye kab nikalna chahiye,When should I leave to make it on time,GET_ESTIMATED_DEPARTURE,navigation
+10 baje ke liye alarm ko phir se set karen,Re - set an alarm for 10,UPDATE_ALARM,alarm
+timer ko shuru karo,turn timer on,CREATE_TIMER,timer
+timer ko band karo,timer off please,PAUSE_TIMER,timer
+ye poori playlist ko skip karo,Skip this whole playlist,SKIP_TRACK_MUSIC,music
+Agar mai abhi nikalta hu to mai portland kab pahunchunga,when will i arrive in portland if i leave now,GET_ESTIMATED_ARRIVAL,navigation
+kachra baahar nikalne ke liye reminder update kare,Update the reminder to taking out the trash,UPDATE_REMINDER_TODO,reminder
+Ed ko bataen ki concert 7 baje shuru hota hai lekin mai vaha 6 baje pahunchunga,Tell Ed that the concert starts at 7 but I will be there at 6,SEND_MESSAGE,messaging
+Stopwatch ko start karo,Start the Stopwatch,CREATE_TIMER,timer
+Plants ko paani dene ka mera reminder kab he ?,When is my reminder to water the plants ?,GET_REMINDER_DATE_TIME,reminder
+Thursday 5 PM ke liye ek alarm laga dijiye,Create alarm for Thursday 5 PM,CREATE_ALARM,alarm
+please song ko 5 stars de,give song five stars please,LIKE_MUSIC,music
+mujhe mera assignment submit karne ke liye sham 5 baje yad dilai,Remind me to submit my assignment at 5 pm,CREATE_ALARM,alarm
+Palo Alto degree Fahrenheit ke aas paas kitni sardi hai,How cold is it around Palo Alto degree Fahrenheit,GET_WEATHER,weather
+subah 7 baje ke liye daily wake up alarm set kare,set a daily wake up alarm for 7 am,CREATE_ALARM,alarm
+mere liye aj ke remain reminders pado,Read me the remain reminders for today .,GET_REMINDER,reminder
+10 minutes ke liye alarm ko snooze karo,Snooze the alarm for 10 minutes,SNOOZE_ALARM,alarm
+mujhe appointment ka reminder dikhao,Show me appointment reminder .,GET_REMINDER,reminder
+kal ke liyeweather ke bare mei yaad dilaye,remind me of the weather for tomorrow,GET_WEATHER,weather
+Banaye gaye last alarm ko remove kare,Remove the last alarm created,DELETE_ALARM,alarm
+kal mujhe shopping jaane ke liye yaad dilaayen.,remind me to go shopping tomorrow .,CREATE_REMINDER,reminder
+music ko band karo,Turn off the music,STOP_MUSIC,music
+367 par detour kitna lamba hai,How long is the detour on 367,GET_INFO_TRAFFIC,navigation
+NYC se Washington DC ki doori,Distance from NYC to Washington DC,GET_DISTANCE,navigation
+Boston and Washington DC ke beech me heaviest traffic kaha hai,Where is the heaviest traffic between Boston and Washington DC,GET_INFO_TRAFFIC,navigation
+10 minutes ke liye mere alarm ko snooze kare.,Snooze my alarm 10 minutes .,SNOOZE_ALARM,alarm
+next Friday El Paso me konse comedians performing kar rahe he,What comedians are performing im El Paso next Friday,GET_EVENT,event
+Mujhe is Sunday subha 10 baje Maddie ko invite karne ke liye yaad dilaayen.,Remind me to invite Maddie over this Sunday at 10 am .,CREATE_REMINDER,reminder
+kya agle hafte baarish hone wali hai ?,is it going to rain next week ?,GET_WEATHER,weather
+Aaj 3 pm ko mujhe meeting ke liye tayyar hone ke liye yaad dilaayen,Remind me to start getting ready for the meeting at 3 pm today,CREATE_REMINDER,reminder
+music reminder me guitar strings add kare,Add guitar strings to music reminder,UPDATE_REMINDER_TODO,reminder
+Kya new orleans me traffic heavy he,is traffic heavy in new orleans,GET_INFO_TRAFFIC,navigation
+Alarm cancel kare,cancel alarm,DELETE_ALARM,alarm
+Please timer me 30 minutes add kare,Please add 30 minutes to the timer,ADD_TIME_TIMER,timer
+raat 10:30 baje ke liye reminder alarm set kare,Set a reminder alarm for 10 : 30 pm,CREATE_ALARM,alarm
+kya Kelly ke liye ek video message record karsakte hai,can you record a video message for kelly,SEND_MESSAGE,messaging
+bahar kitni thand hai?,How cold is it outside ?,GET_WEATHER,weather
+timer ko 5 minutes ke liye update karen,update timer to 5 minutes,UPDATE_TIMER,timer
+timer ko start karo,Start timer,CREATE_TIMER,timer
+is hafte baarish ki umeed kab hai,When is rain expected this week ?,GET_WEATHER,weather
+sunrise kab hai,when is sunrise,GET_SUNRISE,weather
+Weekend ke dino ke liye noon ka naya alarm create kare,Create a new alarm at noon for the days of the weekend,CREATE_ALARM,alarm
+"Agar mai Southampton se subah 11 baje ek car drive karta hoon , toh mai Wigan kab pahunchunga ?","If I drive a car from Southampton at 11 am , when will I get to Wigan ?",GET_ESTIMATED_ARRIVAL,navigation
+music roko,pause music,PAUSE_MUSIC,music
+kya aap thoda Lady Gaga play karsakte ho,Can you play some Lady Gaga,PLAY_MUSIC,music
+Kya rain hone ki aashanka hai?,is it supposed to rain ?,GET_WEATHER,weather
+Kya kal sunny hoga ya cloudy hoga?,Will it be sunny or cloudy tomorrow ?,GET_WEATHER,weather
+is Saturday Toronto me Kid friendly events,Kid friendly events in Toronto this Saturday,GET_EVENT,event
+mere reminder ko badlein from one bag of coffee to two,Change my reminder from one bag of coffee to two,UPDATE_REMINDER_TODO,reminder
+kya is hafte whitefish bay me christmas caroling hai,does whitefish bay have christmas caroling this week,GET_EVENT,event
+is song ko thumbs down kare,thumbs down this song,DISLIKE_MUSIC,music
+Colorado Springs se Pueblo tak traffic kaisa hai,What is the traffic like from Colorado Springs to Pueblo,GET_INFO_TRAFFIC,navigation
+Mere pas kitne alarms he ?,How many alarms do I have ?,GET_ALARM,alarm
+ye last song ko dohraye,repeat this last song,PREVIOUS_TRACK_MUSIC,music
+nola me traffic kaisa hai,how is the traffic in nola,GET_INFO_TRAFFIC,navigation
+Atlanta me Christmas tree trimming parties,Christmas tree trimming parties in Atlanta,GET_EVENT,event
+Meri doctor ki apppointment ka reminder kab ke liye set hai?,My doctor appointment reminder is set for when ?,GET_REMINDER_DATE_TIME,reminder
+mujhe subah 5 baje ka alarm set chaahie,I need an alarm set for 5 am,CREATE_ALARM,alarm
+Aaj kitni garmi hone wali hai,How hot will it get today,GET_WEATHER,weather
+kya Highway 44 par kuch construction chal raha hai,Is there construction on Highway 44,GET_INFO_TRAFFIC,navigation
+Kal ke liye alarm set kare,Set an alarm for tomorrow,CREATE_ALARM,alarm
+Aaj shaam ka time,Dusk time today,GET_SUNSET,weather
+Monday 8 am ke liye ek alarm ko schedule karen,Schedule an alarm for 8 am on Monday am,CREATE_ALARM,alarm
+morning music naam ki ek playlist banao,make a playlist called morning music,CREATE_PLAYLIST_MUSIC,music
+har weekday subah 6:30 bajhe ke liye alarm set kare,set alarm for every weekday at 6 : 30 am,CREATE_ALARM,alarm
+kya 121 par express lane khul chuki hai,IS THE EXPRESS LANE OPEN ON 121,GET_INFO_TRAFFIC,navigation
+Please is trackko stop kare,please stop this track,STOP_MUSIC,music
+Scottsdale se sun city tak drive kitna lamba hai,How long does it take to drive to Sun City from Scottsdale,GET_ESTIMATED_DURATION,navigation
+kitne miles pehle traffic shuru hui,How many miles ago did the traffic start,GET_INFO_TRAFFIC,navigation
+"Muje Caribbean ka weather dikhaye , please .","Give me the weather for Caribbean , please .",GET_WEATHER,weather
+Star Wars group post ke liye Angry face,Angry face at the Star Wars group post,REACT_MESSAGE,messaging
+mujhe is weekke mere sarey reminders dikhaye,Show me all my reminders for this week .,GET_REMINDER,reminder
+Kesha play kare,play Kesha,PLAY_MUSIC,music
+9 pm ke liye ek night time alarm set karo,Set a night time alarm for 9 pm,CREATE_ALARM,alarm
+mere timer ko phir se shuru kare,Restart my timer .,RESTART_TIMER,timer
+kya aaj raat ke liye freeze warning hai,is there a freeze warning for tonight,GET_WEATHER,weather
+Is week ke liye mere dinner reminders kon se location ke baare me kehte hai ?,What location does my dinner remidners for the week say ?,GET_REMINDER_LOCATION,reminder
+do songs skip kare,skip two songs,SKIP_TRACK_MUSIC,music
+mera turkey timer badal do,Change my turkey timer,UPDATE_TIMER,timer
+Har Friday subha 9 baje ke liye alarm banao.,Make an alarm for every Friday at 9 am .,CREATE_ALARM,alarm
+Kya aaj Naples me hawa chalegi?,Will it be windy today in Naples ?,GET_WEATHER,weather
+kya time par rain hone wali hai ?,What time is it supposed to rain ?,GET_WEATHER,weather
+timer ko phir se shuru karo,Resume timer,RESUME_TIMER,timer
+dopahar 3 baje girl scout meeting ka reminder hata de,Remove the reminder about the girl scout meeting at 3 pm,DELETE_REMINDER,reminder
+mere cookie timer par kitna time elapse hua hai,What is the time elapsed on my cookie timer,GET_TIMER,timer
+Celine Dion ke song ko pause karo,Pause the Celine Dion song,PAUSE_MUSIC,music
+sunrise kab hai?,When is sunrise ?,GET_SUNRISE,weather
+kya aaj traffic thik hai,Is the traffic okay today,GET_INFO_TRAFFIC,navigation
+49th Street par abhi ka traffic kya hai,What is the current traffic on 49th Street,GET_INFO_TRAFFIC,navigation
+Aaj dopahar 3 baje Edinburgh me mausam kaisa rahega,What kind of weather will be in Edinburgh today at 3 pm,GET_WEATHER,weather
+cello timer par kitna time lagta he ?,how much longer on the cello timer ?,GET_TIMER,timer
+Muje mere alarms dikhaye,Show me my alarms,GET_ALARM,alarm
+Please kya aap dryer timer me 9 minutes add karsakte hai,Could you please add 9 minutes to dryer timer,ADD_TIME_TIMER,timer
+Music ko pause kare,Pause music,PAUSE_MUSIC,music
+mujhe sham 5 baje cook karne ke liye yaad dilayen,Remind me to cook at 5 pm,CREATE_REMINDER,reminder
+5 min ke bad timer phir se shuru kare,resume timer after 5 min,RESUME_TIMER,timer
+Is song hamesha ke liye ko hata den,Remove this song permanently,REMOVE_FROM_PLAYLIST_MUSIC,music
+tuesday ke liye reminder set kare,Set a reminder for Tuesday,CREATE_REMINDER,reminder
+"Peter ko message bheje ke ah , you ' re such a mess .","send a message to Peter ah , you ' re such a mess .",SEND_MESSAGE,messaging
+madonna ko bajao,Play madonna,PLAY_MUSIC,music
+Mujhe local neighborhood group se messages dikhao,Show me messages from the local neighborhood group,GET_MESSAGE,messaging
+Wow Brody ne jo last text bheja tha,Wow the last text Brody sent,REACT_MESSAGE,messaging
+Vapas javab do,Reply back,SEND_MESSAGE,messaging
+meeting ke liye aaj dopahar ka reminder set kare,set a reminder for meeting for noon today,CREATE_REMINDER,reminder
+television timer ko 30 minutes ke liye increase kare,Increase television timer by 30 minutes,ADD_TIME_TIMER,timer
+fortnight ke liye har weekdays ke din subah 7 baje alarm lagaye .,make an alarm for every weekday at 7 am for a fortnight,CREATE_ALARM,alarm
+mujhe 7 day forecast dikhao.,Show me the 7 day forecast .,GET_WEATHER,weather
+kya aap timer ko fir se shuru kar sakte hai,can you restart the timer,RESTART_TIMER,timer
+sabhi timers turant band kardo,Shut off all timers immediately .,PAUSE_TIMER,timer
+Show all concert ke remidners for the month,Show all concert reminders for the month,GET_REMINDER,reminder
+kya umbrella zaroori hai,is an umbrella required,GET_WEATHER,weather
+aisa hi koi aur song play karo,Play another song like this,PLAY_MUSIC,music
+abhi se organic food khareedne ke liye mera reminder update karen.,Update my reminder to buy organic food from now on .,UPDATE_REMINDER,reminder
+sam hunt play karo,play sam hunt,PLAY_MUSIC,music
+Please mere run timer ko resume kare,Please resume my run timer .,RESUME_TIMER,timer
+Mujhe yaad dilaayen ki kal 11:08 am ko Seager ki flight aayegi,Remind me that Seager ' s flight comes in at 11 : 08 am tomorrow,CREATE_REMINDER,reminder
+Florida ke liye kitne miles hai,How many miles is it to Florida,GET_DISTANCE,navigation
+wo songs ko dislike karo,Dislike those songs .,DISLIKE_MUSIC,music
+song ko phir se shuru karen,Restart song,REPLAY_MUSIC,music
+please alarm snooze kare,Please snooze the alarm,SNOOZE_ALARM,alarm
+mere timer ko cancel kare,cancel my timer,DELETE_TIMER,timer
+Jab me run karna start karu tab timer ko set kare,Set timer to begin when i start running,CREATE_TIMER,timer
+Houston se Dallas kitne miles hai,How many miles is Dallas from Houston,GET_DISTANCE,navigation
+sham 5 baje new Baltimore se Detroit tak ka sabse acha rasta konsa hai,What ' s the best route from new Baltimore to Detroit at 5 PM,GET_DIRECTIONS,navigation
+Mike se pucho ki Dining Group kab Positano jaraha hai.,Ask Mike when the Dining Group is going to Positano ' s .,SEND_MESSAGE,messaging
+interview questions ko finish karne ke liye me yad dilana chahta hu,i want to be reminded to finish interview questions,CREATE_REMINDER,reminder
+mera 3rd alarm kis waqt ke liye set hai?,What time is my 3rd alarm set for ?,GET_ALARM,alarm
+current alarm ko 5 am se 6 am me badale.,Change the current alarm for 5 am to be at 6 am .,UPDATE_ALARM,alarm
+Mene kis din dentist appointment ke liye reminder set kiya he?,what day did I set the reminder for the dentist appointment ?,GET_REMINDER_DATE_TIME,reminder
+Friday ko smash cake ki practice karne ke liye reminder set kare.,Set up reminder to do practice smash cake Friday .,CREATE_REMINDER,reminder
+Monica ko batao ki we are all leaving for the Gwen Stefani concert this Saturday at 7 : 00 pm,Let Monica know that we are all leaving for the Gwen Stefani concert this Saturday at 7 : 00 pm .,SEND_MESSAGE,messaging
+aj weather kaisa hai ?,How is the weather today ?,GET_WEATHER,weather
+Mere 6 : 00 pm ke reminder ko 6 : 30 pm me update kare,Update my 6 : 00 pm reminder to 6 : 30 pm,UPDATE_REMINDER,reminder
+is track ko phir se shuru karen,restart this track,REPLAY_MUSIC,music
+marietta aur atlanta ke beech traffic kaisa hai,how is traffic between marietta and atlanta,GET_INFO_TRAFFIC,navigation
+Please mere timer ko 2 . 5 hours me badle,Please change my timer to 2 . 5 hours,UPDATE_TIMER,timer
+mera alarm band kardo,Turn off my alarm,SILENCE_ALARM,alarm
+Agle hafte ka forecast kya hai,What ' s next week ' s forecast,GET_WEATHER,weather
+"Rachel , Sam aur Josh ko ek group text karo aur bolo ki the party starts at ten and they better be there .","Send a group text to Rachel , Sam and Josh saying that the party starts at ten and they better be there .",SEND_MESSAGE,messaging
+Labor Day weekend ke liye hamare paas konse reminders he,What reminders do we have for Labor Day weekend ?,GET_REMINDER,reminder
+aaj ke liye mere reminders kya hai,What are my reminders for today,GET_REMINDER,reminder
+Kya aaj raat thand hogi,Is it going to be cold tonight,GET_WEATHER,weather
+Bound Brook me agar vahan koi flooding hai ?,If there any flooding in Bound Brook ?,GET_INFO_ROAD_CONDITION,navigation
+kya waha koi accidents hai,Are there any accidents,GET_INFO_TRAFFIC,navigation
+Dayton tak kitne miles hai,How many miles until Dayton,GET_DISTANCE,navigation
+last song ke shuruaat me wapas aa gaya,got back to the begin of the last song,PREVIOUS_TRACK_MUSIC,music
+kya aap Pandora par song ko pause karoge?,Will you pause the song on Pandora ?,PAUSE_MUSIC,music
+Hame kitne inch baarish mili he,how many inches of rain did we get,GET_WEATHER,weather
+12 am ko mujhe meri meeting ke baare me yaad dilaayen,Remind me of my meeting at 12 am,CREATE_REMINDER,reminder
+timer ko 15 minutes badhaen,Increase timer by 15 minutes,ADD_TIME_TIMER,timer
+bachcho ko sone ke liye yad dilane 9 baje ka timer set kare,set timer at 9 to remind kids its bed time,CREATE_TIMER,timer
+aaj ke liye low kya hai,What is the low for today,GET_WEATHER,weather
+multiple days ke liye alarm set kare .,Set alarm for multiple days .,CREATE_ALARM,alarm
+Please Spartacus ko jaanne de ke we will have our costume party Saturday January 5th at the Holiday Inn Banquet Center,Please let Spartacus know that we will have our costume party Saturday January 5th at the Holiday Inn Banquet Center,SEND_MESSAGE,messaging
+next Tuesday ke liye dog ' s vet appointment reminder delete kare,Delete the dog ' s vet appointment reminder for next Tuesday .,DELETE_REMINDER,reminder
+Neil Diamond play kare,play Neil Diamond,PLAY_MUSIC,music
+timer ko roke.,Halt timer .,PAUSE_TIMER,timer
+ek video send karo,Send a video,SEND_MESSAGE,messaging
+Meri Wisconsin se washington tak ki ride kitni lambi hai,How long is my ride from Wisconsin to washington,GET_ESTIMATED_DURATION,navigation
+"please , ek timer banaye","Make a timer , please",CREATE_TIMER,timer
+exercise ki reminder ke liye samai badle,change the time for exercise reminder,UPDATE_REMINDER,reminder
+mere pas kitne alarms hai,How many alarms do I have,GET_ALARM,alarm
+Agar mai dopahar 2:30 baje nikalta hu to 125th street pahunchne me kitna samay lagega.,How long will it take to go to 125th street if I leave at 2 : 30 pm .,GET_ESTIMATED_DURATION,navigation
+is song ko phir kabhi na bajaye,Never play this song again,REMOVE_FROM_PLAYLIST_MUSIC,music
+Please kya aap Pandora ka my music app bana sakte hai,Could you make Pandora my music app please,SET_DEFAULT_PROVIDER_MUSIC,music
+kya Milena Jacare i se campos do jordao tak dopahar se pehle pahuch jayega ?,Can Milena get from Jacare \u00ed to Campos do Jordao before noon ?,GET_ESTIMATED_ARRIVAL,navigation
+Is song ko five stars dijiye,give this song five stars !,LIKE_MUSIC,music
+classical sangeet bajao,Play classical music .,PLAY_MUSIC,music
+cookie exchange parties,cookie exchange parties,GET_EVENT,event
+Kya mujhe coat ki zaroorat hai,do I need a coat,GET_WEATHER,weather
+Mere alarm ko shaam 6:45 me change kare.,change my alarm to 6 : 45 pm .,UPDATE_ALARM,alarm
+aaj raat kiske pas live music hai,Who has live music tonight,GET_EVENT,event
+"March 1st , 2019 ke liye muje sabhi reminders dikhaye .","show me all reminders for March 1st , 2019 .",GET_REMINDER,reminder
+Justin Bieber ke songs kabhi na bajaye .,Never play songs by Justin Bieber .,REMOVE_FROM_PLAYLIST_MUSIC,music
+dog ke meds ke reminder ko subah aur sham me badlo,Change the reminder for the dog ' s meds to morning and night,UPDATE_REMINDER_DATE_TIME,reminder
+subha 7 baje jagao,Wake up at 7 am,CREATE_ALARM,alarm
+Please Aaj dopahar 5 baje ke liye alarm set kare,Please set an alarm for 5 pm today .,CREATE_ALARM,alarm
+aaj baahar kaisa rahega,how will it be outside today,GET_WEATHER,weather
+Kya aap ise 15 seconds ke liye time kar sakte he,will you time this for 15 seconds,CREATE_TIMER,timer
+SOUTHEAST OKLAHOMA ke liye SEVER WEATHER UPDATE kya hai ?,WHAT IS THE SEVER WEATHER UPDATE FOR SOUTHEAST OKLAHOMA ?,GET_WEATHER,weather
+mujhe subah 9 bajhe dog ko feed karne ke liye yaad dilaye,Remind me to feed the dog at 9 am,CREATE_REMINDER,reminder
+agle station par jaye,skip to the next station,SKIP_TRACK_MUSIC,music
+Aaj ke liye mere total reminders kitne bache he?,What is the total of my reminders left for today ?,GET_REMINDER_AMOUNT,reminder
+please meri current playlist ko shuffle par daalen,please put my current playlist on shuffle,START_SHUFFLE_MUSIC,music
+kya is weekend Sarah ke pas koi movie reminders hai ?,Does Sarah have any movie reminders this weekend ?,GET_REMINDER,reminder
+Mere coffee timer mese time ko remove kare,Remove time from my coffee timer,SUBTRACT_TIME_TIMER,timer
+Kya St. George me koi wine tasting events hai,Are there any wine tasting events in St . George,GET_EVENT,event
+Terry ko message kariye ki I did hear from Joe and he is coming to the party with me on Sunday,Message Terry that I did hear from Joe and he is coming to the party with me on Sunday .,SEND_MESSAGE,messaging
+Me reminder ko dekhne ke liye kab expect kar sakti hu for my brothers science club meeting ?,When should I expect to see the reminder for my brothers science club meeting ?,GET_REMINDER_DATE_TIME,reminder
+wake up alarm set karo,set wake up alarm,CREATE_ALARM,alarm
+mujhe 12th may ko 7 baje jagao,Wake me up at 7 on May 12th .,CREATE_ALARM,alarm
+Asal me wo alarm ko pm me badal do .,Change that alarm to pm actually .,UPDATE_ALARM,alarm
+pichla 3 song dobara play kare,play the last 3 songs again,PREVIOUS_TRACK_MUSIC,music
+kya Salem me baarish hone wali hai ?,Is it supposed to rain in Salem ?,GET_WEATHER,weather
+mere wakeup alarm ko modify kare,modify my wakeup alarm,UPDATE_ALARM,alarm
+kal ka low temperature kya hai ?,What is the low temperature tomorrow ?,GET_WEATHER,weather
+highway ko avoid karte hue route ko display kare,Display route that avoids highway,GET_DIRECTIONS,navigation
+sirf R & B ke songs ko bajao,Only play R & B songs,PLAY_MUSIC,music
+Mujhe Wilkes pahunchne ke liye kitna samay lagega,How long will it take for me to get to Wilkes,GET_ESTIMATED_DURATION,navigation
+is weekend ke liye forecast kya hai ?,What ' s the forecast for this weekend ?,GET_WEATHER,weather
+Jamie ko bataye ki bacchhe aur me dopahar ke aas pass vaha honge.,Tell Jamie the kids and I will be there around noon .,SEND_MESSAGE,messaging
+dinner ke reminder ko 6 pm se 7 pm me badle,change dinner reminder from 6 pm to 7 pm,UPDATE_REMINDER_DATE_TIME,reminder
+Please 7 baje ke liye alarm set karen,Please set alarm for 7,CREATE_ALARM,alarm
+aaj Eugene ke liye high forecast kya hai,What is the forecast high for Eugene today,GET_WEATHER,weather
+Is song ko like karen,Like this song,LIKE_MUSIC,music
+Please aaj ke liye sabhi reminders ko cancel kare,Please cancel all reminders for today,DELETE_REMINDER,reminder
+response bhejo .,Send response .,SEND_MESSAGE,messaging
+5 minutes aur,5 more minutes,SNOOZE_ALARM,alarm
+Please next 2 weeks ke liye 9 pm ka alarm ring kare,Please ring the alarm at 9 pm for the next 2 weeks,CREATE_ALARM,alarm
+Prince ke greatest hit play kare,Play Prince ' s greatest hit,PLAY_MUSIC,music
+Please Itunes par work out karne ke liye meri play list ko bajao,please play my play list for working out on Itunes,PLAY_MUSIC,music
+101 par traffic jam hai,Traffic jams on the 101,GET_INFO_TRAFFIC,navigation
+car tuneup reminder kaha kehta he ?,Where does the car tuneup reminder say ?,GET_REMINDER_LOCATION,reminder
+Is weekend ke liye saare reminders ko nikaal do,Remove all reminders for this weekend .,DELETE_REMINDER,reminder
+Kya muje kal meri umbrella lani chahiye,Should I bring my umbrella tomorrow,GET_WEATHER,weather
+wo alarm band kare,Turn off that alarm,SILENCE_ALARM,alarm
+"dad ka cash withdraw karne ka mera reminder, kya aap usey update karsakte hai?","My reminder about withdrawing cash for Dad , can you update it ?",UPDATE_REMINDER,reminder
+kya hum workout timer ko 5 minutes ke liye badha sakte hai ?,Can we make the workout timer 5 minutes longer ?,ADD_TIME_TIMER,timer
+kya barish ke wajah se kahi bhi traffic slow down ho raha hai,Is traffic slowing down anywhere because of the rain,GET_INFO_TRAFFIC,navigation
+please alarm ko band kardo,Turn the alarm off please,SILENCE_ALARM,alarm
+Mere saarey alarms hata do,Remove all my alarms .,DELETE_ALARM,alarm
+Please crepe timer se 60 seconds ko subtract kare,Please subtract 60 seconds from the crepe timer,SUBTRACT_TIME_TIMER,timer
+Mere timer ko resume kare.,Resume my timer .,RESUME_TIMER,timer
+humidity ka level kal kya hona chahiye?,What are the humidity levels supposed to be tomorrow ?,GET_WEATHER,weather
+Beijing me kitne fahrenheit degree cold he,How cold is it at Beijing in degree fahrenheit,GET_WEATHER,weather
+Raleigh se Durham tak jaane wala traffic kaisa hai,What is the traffic driving from Raleigh to Durham,GET_INFO_TRAFFIC,navigation
+mere timer me 3 hours add karen,Add 3 hours to my timer,ADD_TIME_TIMER,timer
+song ko pause kare,pause the song,PAUSE_MUSIC,music
+kya kal afternoon baarish hogi,will it rain tomorrow afternoon,GET_WEATHER,weather
+thursday ko mere reminders kya hai,what are my reminders on thursday ?,GET_REMINDER,reminder
+alarm ko discontinue karo,Discontinue the alarm,DELETE_ALARM,alarm
+"ruko , ye gana , bajne se ruko","Wait , this song , stop it from playing",STOP_MUSIC,music
+timer par kitna samay bacha hai,How much time left on the timer,GET_TIMER,timer
+mere daily morning alarm ko 7 am me badlen,Change my daily morning alarm to 7 am,UPDATE_ALARM,alarm
+last song ko phir se bajao,Repeat last song,PREVIOUS_TRACK_MUSIC,music
+kya aaj baarish honi chahiye,Is it supposed to rain today,GET_WEATHER,weather
+Please mere alarm ko stop kare,please stop my alarm,SILENCE_ALARM,alarm
+kya aap mujhe aaj sham 5 baje ke liye dinner reservations book karne ke liye yaad dila sakte hai,Can you remind me to book dinner reservations for 5 pm this evening,CREATE_REMINDER,reminder
+Kya aap iheartradio par 98 rock ko play kar sakte he,can you play 98 rock on iheartradio,PLAY_MUSIC,music
+kitne minutes bache hai,how many minutes left,GET_TIMER,timer
+aaj ke liye high kya hai,Whats the high for today ?,GET_WEATHER,weather
+Is weekend ko Los Angeles me kya hone wala hai,What ' s happening in Los Angeles this weekend,GET_EVENT,event
+mere next alarm ko cancel kardo,Cancel my next alarm,DELETE_ALARM,alarm
+30 minutes se alarm ko reset kare,reset the alarm to 30 minutes,CREATE_ALARM,alarm
+"Please is hafte Barcelona , Spain ke weather forecast ke bare me search kare","Please search for the weather forecast of Barcelona , Spain this week ?",GET_WEATHER,weather
+"seattle , USA ke liye forecast kya hai ?","What is the forecast for seattle , USA ?",GET_WEATHER,weather
+alarm ko off kardo please,"turn off the alarm , please",SILENCE_ALARM,alarm
+song ko pause kare,pause the song,PAUSE_MUSIC,music
+kya mujhe aaj subah jacket ki zaroorat hai ?,Do I need a jacket this morning ?,GET_WEATHER,weather
+Sabhi Kenny Chesney bajao,Play all Kenny Chesney,PLAY_MUSIC,music
+mere pas is week ke liye kitne dinner reminders hai ?,How many dinner reminders do I have for this week ?,GET_REMINDER_AMOUNT,reminder
+usko good evening wish kijiye,Wish him a good evening .,SEND_MESSAGE,messaging
+Channel ko band kijiye,stop the channel,STOP_MUSIC,music
+saarey alarms delete kardo,Delete all alarms,DELETE_ALARM,alarm
+abhi phirse shuru kare,resume now,RESUME_TIMER,timer
+bas abhi Miami pahucha key west drive karne ke liye kitni der lagegi,"just arrived in Miami , how long will it take to drive to key west",GET_ESTIMATED_DURATION,navigation
+mujhe next week gatlinburg me hone wali events ke baare me bataen,tell me events next week in gatlinburg,GET_EVENT,event
+is month me apne bacchhe ko Plymouth me Santa se milne ke liye kaha leja sakti hu,Where can I take my kid to meet Santa in Plymouth this month,GET_EVENT,event
+current track ko repeat par rakhe,put current track on repeat,REPLAY_MUSIC,music
+agle mahine Boston me kya ho raha hai,What ' s going on in Boston next month,GET_EVENT,event
+Mujhe subha 5 baje uthao,Get me up at 5 am,CREATE_ALARM,alarm
+aaj kis US city ka temperature sabse garm hai,what US city has the hottest temperature today,GET_WEATHER,weather
+pop music ki ek playlist banao .,create a playlist of pop music,CREATE_PLAYLIST_MUSIC,music
+is week mere weighing ke baare me reminder hata de,remove reminder about weighing myself this week,DELETE_REMINDER,reminder
+is dopaher kisi samay San Diego pahunchne ke liye train ke safar ke liye needed time calculate kare,Calculate the time needed for train travel to reach San Diego sometime this afternoon .,GET_ESTIMATED_DURATION,navigation
+alarm tak kitne ghante hai ?,how many hours until the alarm ?,GET_ALARM,alarm
+Aaj ka weather kya he,What ' s the weather today,GET_WEATHER,weather
+Agala song,Next song,SKIP_TRACK_MUSIC,music
+dudh kharidne ke reminder ko aj 3pm ko post pone kare,post pone the reminder to buy milk to 3 pm today,UPDATE_REMINDER_DATE_TIME,reminder
+Kya is afternoon me koi sports events he,Are there any sports events this afternoon,GET_EVENT,event
+Aaj raat ko mera reminder mujhse kahaan par aria se milne ke liye kehta hai ?,Where does my reminder say I ' m supposed to meet Aria tonight ?,GET_REMINDER_LOCATION,reminder
+7 : 30 am ke liye alarm set kare,set an alarm for 7 : 30 am,CREATE_ALARM,alarm
+Highway 101 se Bremerton ke liye kya koi construction delays hai,Are there any construction delays for Highway 101 to Bremerton,GET_INFO_TRAFFIC,navigation
+Timer me kitna time bacha hai?,How much time is left on the timer ?,GET_TIMER,timer
+kya ap aj shaam mere bete ke alarm ko band karne ke liye reminder set karsakte hai ?,Can you set a reminder to turn off my son ' s alarm this evening ?,CREATE_REMINDER,reminder
+birthday dinner reminder kaha hona chahiye ?,Where is the birthday dinner reminder supposed to be ?,GET_REMINDER_LOCATION,reminder
+Mere timer par time badal do.,Change the time on my timer .,UPDATE_TIMER,timer
+Jay - Z ke dwara sangeet ka karyakram,Concerts by Jay - Z,GET_EVENT,event
+Aaj raat beijing me kitna garm hai degree celsius me,How hot is it beijing tonight in degree celsius,GET_WEATHER,weather
+Agar me abhi nikalta hu to Shreveport pohochne me muje kitna time lagega,how long will it take me to get to Shreveport if I leave now,GET_ESTIMATED_DURATION,navigation
+Kya hurricane mere area ko affect karega ?,Will the hurricane affect my area ?,GET_WEATHER,weather
+sabhi timers ko cancel karo,cancel all timers,DELETE_TIMER,timer
+590 par traffic kesa he,How ' s traffic on 590,GET_INFO_TRAFFIC,navigation
+timer number 3 ko end kare,end timer number 3,DELETE_TIMER,timer
+Kya aap mere sabhi Lamb of God ke music catalogue ko mere Apple Music me add karsakte hai,Can you add all of Lamb of God ' s music catalogue to my Apple Music,ADD_TO_PLAYLIST_MUSIC,music
+Cam ko yaad dilao ki aaj raat 7 baje hamare paas dinner date hai,Remind Cam that we have a dinner date tonight at 7 pm .,CREATE_REMINDER,reminder
+Lap timer ko band kare,Stop lap timer,PAUSE_TIMER,timer
+Me second timer me 2 hours and 45 minutes ko add karne ke liye request kar raha hu,I ' m requesting 2 hours and 45 minutes time set for the second timer,CREATE_TIMER,timer
+Sunday School group ke messages dikhao,Show messages from Sunday School group .,GET_MESSAGE,messaging
+Is song ko my favourites me add karen\,Add this song to my favorites,ADD_TO_PLAYLIST_MUSIC,music
+uptown Jackson ke liye construction ku par kiye\\n bina directions le,Get directions to uptown Jackson without passing construction .,GET_DIRECTIONS,navigation
+Kal kitni garmi hogi,How hot will it be tomorrow,GET_WEATHER,weather
+August 1st ke liye mujhe ek alarm chahiye,I need an alarm for August 1st,CREATE_ALARM,alarm
+r & b bajao,play r & b,PLAY_MUSIC,music
+kya aap timer ko rok denge,Will you pause the timer,PAUSE_TIMER,timer
+kya aap is song ko loop me play karoge?,Would you play this song in loop ?,LOOP_MUSIC,music
+us song ko mere playlist me add kare,add that song to my playlist,ADD_TO_PLAYLIST_MUSIC,music
+mera last set kiya hua alarm remove karo,Remove the alarm I last set,DELETE_ALARM,alarm
+9 pm tak Ann Arbor pohochne ke liye kitne baje nikalne ki zarurat he,what time do I need to leave to get to Ann Arbor by 9 pm,GET_ESTIMATED_DEPARTURE,navigation
+downtown Chicago me traffic kesa he,How is the traffic in downtown Chicago,GET_INFO_TRAFFIC,navigation
+June 9th ke liye ek alarm set karen,Set an alarm for June 9th,CREATE_ALARM,alarm
+"Please, abhi alarm ko band karo.","Turn off the alarm now , please .",SILENCE_ALARM,alarm
+workout timer ko dikhao,Display workout timer,GET_TIMER,timer
+ek minute me timer phir se shuru kare thanks,Resume timer in one minute thanks,RESUME_TIMER,timer
+Italian dinner party music bajaye,play some Italian dinner party music,PLAY_MUSIC,music
+"mera alarm band karo, jaldi.","Shut of my alarm , quickly .",SILENCE_ALARM,alarm
+agar mai ek reminder delete kardu toh kya mai isey phir se dhund sakta hun ya kya mujhe isey phir se recreate karne ki zarurat hai,if i delete one reminder can i find it again or do i need to recreate it,HELP_REMINDER,reminder
+mujhe Doraville pahuchne mei kitni der lagegi agar mai abhi nikalta hoon,How long will it take me to get to Doraville if I leave right now,GET_ESTIMATED_DURATION,navigation
+NYC se cumberland md tak kitne miles hai,How many miles from NYC to Cumberland MD,GET_DISTANCE,navigation
+Sabhi reminders band kare,turn off all reminders,DELETE_REMINDER,reminder
+kya aaj subah barfile toofan se sadke abhi bhi kharab hai?,is roads still bad this morning from the snow storm ?,GET_INFO_ROAD_CONDITION,navigation
+Is track ko skip kardo,skip this track,SKIP_TRACK_MUSIC,music
+work meeting ke reminder ko 9 ke bajaye Monday ko subah 10 baje me badlo,Change the reminder for the work meeting to 10 am on Monday rather than 9 .,UPDATE_REMINDER_DATE_TIME,reminder
+Kya aaj shaam ko snowing hogi?,Will it be snowing this evening ?,GET_WEATHER,weather
+Kya aaj raat sardi hogi,will it be chilly tonight,GET_WEATHER,weather
+Atlantic City me Christmas events,Christmas events in Atlantic City,GET_EVENT,event
+mai Journey ka Don ' t Stop Believing sunna chahta hoon,I want to hear Journey Don ' t Stop Believing .,PLAY_MUSIC,music
+mere timer ko reset kare,reset my timer,RESTART_TIMER,timer
+Me chahta hu ki Spotify mera default music app ho,I would like Spotify to be my default music app,SET_DEFAULT_PROVIDER_MUSIC,music
+Thursday subha 9 baje ke liye ek alarm add karen,Add an alarm for Thursday at 9 am,CREATE_ALARM,alarm
+Aaj dopahar ko mausam kaisa hone wala hai?,How ' s the weather gonna be this afternoon ?,GET_WEATHER,weather
+pandora ko default provider ke roop me rakhe,put pandora as the default provider,SET_DEFAULT_PROVIDER_MUSIC,music
+Kya mai watertown ave se hokar newton terrace pahunch sakta hu,can i get to newton terrace via watertown ave,GET_DIRECTIONS,navigation
+Kripya mere sare reminders list karo.,Please list all my reminders,GET_REMINDER,reminder
+kya aap Friday subah 7 aur 8 baje ke liye alarms create karsakte hai?,Could you create alarms for Friday at 7 and 8 am ?,CREATE_ALARM,alarm
+Thursday ko Mesquite me Poker parties,Poker parties in Mesquite on Thursday,GET_EVENT,event
+Pensacola se Gulf Breeze tak traffic kaisa hai,What is the traffic like from Pensacola to Gulf Breeze,GET_INFO_TRAFFIC,navigation
+please kal hardy me Music festival,Music festival in hardy tomorrow please,GET_EVENT,event
+Is track ko thumbs up den.,Give this track a thumbs up .,LIKE_MUSIC,music
+Jamie ki taraf se Heart ka text .,Heart text from Jamie .,REACT_MESSAGE,messaging
+"situp timer mein 30 seconds jodein , please","Add 30 seconds to the situp timer , please",ADD_TIME_TIMER,timer
+Eagles concert alert ke kiye location ko Pull up kare .,Pull up the location for the Eagles concert alert .,GET_REMINDER_LOCATION,reminder
+aaj down town miami ke liye traffic report kya hai,what is the traffic report for down town miami today,GET_INFO_TRAFFIC,navigation
+Mujhe Tuesday ko subha 11:45 baje meri flight time ke baare me yaad dilaayen,Remind me of my flight time at 11 : 45 AM Tuesday,CREATE_REMINDER,reminder
+Agle hafte madrid me kitne degrees F me garmi hogi,How hot is it next week madrid in degrees F,GET_WEATHER,weather
+route 8 par kitna traffic he,What is the traffic on route 8,GET_INFO_TRAFFIC,navigation
+har 15 minutes ke liye alarm set karo,Set the alarm for every 15 minutes,CREATE_ALARM,alarm
+Muje Mariah Carey ke songs blocked chahiye,I want songs from Mariah Carey blocked,REMOVE_FROM_PLAYLIST_MUSIC,music
+Wednesday subah 6 baje ke liye alarm set kare,Set alarm for 6 am on Wednesdays,CREATE_ALARM,alarm
+kya Friday ko baadal rahenge \\n?,Is it going to be cloudy on Friday ?,GET_WEATHER,weather
+din ke kaunse samay me traffic sabse bhari hota hai,What time of day is the traffic the heaviest,GET_INFO_TRAFFIC,navigation
+Kya agle Monday ko Los Angeles me baarish hogi?,Will it rain in Los Angeles next Monday ?,GET_WEATHER,weather
+kal 5 am ke liye alarm set karen,Set alarm for 5 am tomorrow,CREATE_ALARM,alarm
+ek das minute ka timer shuru karo,start a ten minute timer,CREATE_TIMER,timer
+kya traffic lamba hai,Is traffic long,GET_INFO_TRAFFIC,navigation
+"Music , ko band kare","The music , turn it off",STOP_MUSIC,music
+timer ko brownies ke liye 15 minutes tak kam kare,Reduce the timer for the brownies to 15 minutes,UPDATE_TIMER,timer
+mere list se workout naam ka timer wipe kare,Wipe the timer named workout from my list,DELETE_TIMER,timer
+WhatsApp par class thread ko like kare.,Like the class thread on WhatsApp .,REACT_MESSAGE,messaging
+"Jacksonville , FL ki oor south ki oor ja rahe I - 95 par traffic kaisa hai","what is the traffic like on I - 95 heading south to Jacksonville , FL",GET_INFO_TRAFFIC,navigation
+please kal ke boat ko shop me lejaane wale alert ko Tuesday me badal den,Please change tomorrow ' s alert to take the boat in to the shop to Tuesday,UPDATE_REMINDER,reminder
+Apko pandora par latin pop bajaana chahiye,you should play latin pop on pandora,PLAY_MUSIC,music
+kya mai 30 minutes ke andar Burnsville pahunch sakta hun?,Can I get to Burnsville within 30 minutes ?,GET_ESTIMATED_ARRIVAL,navigation
+mere kal dopahar ke surgery reminder ko badlein to 2 pm,Change my surgery reminder tomorrow at noon to 2 pm .,UPDATE_REMINDER_DATE_TIME,reminder
+mere timer ko 2.5 ghante ke liye badal do,Change my timer to 2 . 5 hours,UPDATE_TIMER,timer
+Please mujhe subah 8 baje jagao,Please wake me up at 8 am,CREATE_ALARM,alarm
+aaj ka high temperature kya hai,what is the high temperature today,GET_WEATHER,weather
+Please Justin Bieber dwara Sorry ko bajao,Please play Sorry by Justin Bieber,PLAY_MUSIC,music
+kya ab sadken barfili hai,Are the roads currently icy,GET_INFO_ROAD_CONDITION,navigation
+Heidi ko message karo aaj raat dinner red lobster me hoga,Message Heidi dinner tonight will be at red lobster .,SEND_MESSAGE,messaging
+sunrise hone tak kitna samay hai,how much longer until sunrise,GET_SUNRISE,weather
+kya aap is sunday ko mere cousin ke baptism me jaane ke liye mere liye ek reminder set karsakte hai?,Can you set up a reminder for me to go to my cousin ' s baptism this Sunday ?,CREATE_REMINDER,reminder
+5 minute ke liye alarm set kare,Set an alarm for 5 minute,CREATE_ALARM,alarm
+aaj kitne centimeters barf girtee hai ?,How many centimeters of snow fall today ?,GET_WEATHER,weather
+sabhi alarms ko list karo,list all the alarms,GET_ALARM,alarm
+timer ko 10 minutes tak extend karo.,Extend timer by 10 minutes .,ADD_TIME_TIMER,timer
+pandora ko default app banado,make pandora the default app,SET_DEFAULT_PROVIDER_MUSIC,music
+Mujhe twenty minutes me timer shuru karne ke liye yaad dilaayen,Remind me to start a timer in twenty minutes,CREATE_REMINDER,reminder
+Kya aaj Hollywood me construction hai,Is there construction in Hollywood today,GET_INFO_TRAFFIC,navigation
+Manhattan ks se topeka kitni door hai,how far is Topeka from Manhattan ks,GET_DISTANCE,navigation
+mujhe 8 pm tak downtown pahunchne ke liye kis samay par bus leni chahiye?,what time should I take the bus to get downtown by 8 pm ?,GET_ESTIMATED_DEPARTURE,navigation
+mai kab tak is traffic me baitha rahoonga,How long will i be sitting in this traffic,GET_ESTIMATED_DURATION,navigation
+Kya kal dhoop hone wali he,Is tomorrow going to be sunny,GET_WEATHER,weather
+timer me se 30 minutes nikaal do,Remove 30 minutes from the timer,SUBTRACT_TIME_TIMER,timer
+default music app ko change kare,change default music app,SET_DEFAULT_PROVIDER_MUSIC,music
+kal dopahar ke liye ek naya alarm banaen,Create a new alarm for tomorrow afternoon,CREATE_ALARM,alarm
+sunset kab hai,When is sunset,GET_SUNSET,weather
+agle five songs ko shuffle kardo,"The next five songs , shuffle them",START_SHUFFLE_MUSIC,music
+Please mere liye ek Hilda ki music ki play list banayen,Please make me a Hilda ' s music play list .,CREATE_PLAYLIST_MUSIC,music
+Morning ki traffic report,Morning traffic report,GET_INFO_TRAFFIC,navigation
+last song ko repeat kare .,repeat last song,PREVIOUS_TRACK_MUSIC,music
+is gaaney ko bajne se roke,stop this song from playing,STOP_MUSIC,music
+Kay muje abhi nikalna hoga,do i have to leave now,GET_ESTIMATED_DEPARTURE,navigation
+mere liye ye current track loop kare,Loop this current track for me,LOOP_MUSIC,music
+Purchase gas reminder ko tuesday se move karke Monday par laayen.,Move the purchase gas reminder from Tuesday to Monday .,UPDATE_REMINDER_DATE_TIME,reminder
+us reminder ko cancel kare jo kehta hai ki work the door in the neighborhood,Cancel reminder that say work the door in the neighborhood,DELETE_REMINDER,reminder
+bed time naam ka alarm set kare,Set an alarm called bed time,CREATE_ALARM,alarm
+mujhe saarey alarms batao,Show me all alarms,GET_ALARM,alarm
+ramp par sabse nazdeek kahan hai,where is the nearest on ramp,GET_LOCATION,navigation
+five minutes me ek aur alarm set karen,Set another alarm in five minutes,CREATE_ALARM,alarm
+"Mera jogging timer, use rok do please","My jogging timer , pause it please",PAUSE_TIMER,timer
+please mere alarm ko snooze karen,Snooze my alarm please,SNOOZE_ALARM,alarm
+mere roast timer se 10 minutes ghataye,Subtract 10 minutes from my roast timer,SUBTRACT_TIME_TIMER,timer
+Lexington Ky se Louisville Ky tak kitni doori hai,how far is it from Lexington Ky to Louisville Ky,GET_DISTANCE,navigation
+4 pm ko Providence se downtown Boston ke liye directions lao,get directions to downtown Boston from Providence leaving at 4 pm,GET_DIRECTIONS,navigation
+alarm time change karo,Change alarm time,UPDATE_ALARM,alarm
+Minneapolis me water parks,Water parks in Minneapolis,GET_LOCATION,navigation
+Please Monday subha 8 baje ke liye alarm set karen.,Please set an alarm for 8 am on Monday am .,CREATE_ALARM,alarm
+messenger par Angel ki gif par smile kare,Smile at Angel ' s gif on messenger,REACT_MESSAGE,messaging
+mere timer me se 30 minutes nikal do,Subtract 30 minutes from my timer,SUBTRACT_TIME_TIMER,timer
+Kya mere current route par koi delay hai,Is there a delay on my current route,GET_INFO_TRAFFIC,navigation
+Aaj ke liye rain ke percentage kya he?,what is the percentage of rain for today ?,GET_WEATHER,weather
+6 am ko ek alarm set karo,"6 am , set an alarm",CREATE_ALARM,alarm
+thumbs up ke sath text par react kare,React to the text with a thumbs up,REACT_MESSAGE,messaging
+relaxation timer ko phirse shuru karo,Resume the relaxation timer,RESUME_TIMER,timer
+baahar kitne degrees Celsius hai ?,How many degrees Celsius is it outside ?,GET_WEATHER,weather
+betsy se pucho how long the drive is from my house to hers,Ask Betsy how long the drive is from my house to hers,SEND_MESSAGE,messaging
+Meredith ke liye Audio message,Audio message for Meredith,SEND_MESSAGE,messaging
+alarm ko band kardo,Turn off the alarm,SILENCE_ALARM,alarm
+mere paas upcoming reminders kya hai ?,What upcoming reminders do I have ?,GET_REMINDER,reminder
+Aab muje Hilda ki music play list ko bana ke de.,Now make me a Hilda ' s music play list .,CREATE_PLAYLIST_MUSIC,music
+last song ko phir se bajao,Play the last song again,PREVIOUS_TRACK_MUSIC,music
+mujhe mere set kiye hue alarms dikhaye.,Show me the alarms I ' ve set .,GET_ALARM,alarm
+kya aj hailstorm ka koi chance hai ?,Is there a chance for hailstorms today ?,GET_WEATHER,weather
+Monday ki raat ka mausam kaisa dikhta hai,What does the weather look like for Monday night,GET_WEATHER,weather
+mujhe subha 6 baje jaga do,Get me up at 6 am,CREATE_ALARM,alarm
+please kal shaam 415 ke liye reminder set kare,Please set a reminder for 415 tomorrow evening,CREATE_REMINDER,reminder
+Mujhe 5 bajhe tak Goldsbro pahuchne ke liye kis time par Jacksonville se nikalna chahiye,"To arrive in Goldsboro by 5 , what time do I need to leave Jacksonville ?",GET_ESTIMATED_DEPARTURE,navigation
+kal subha 6 baje ke liye ek alarm set karen,Set an alarm for 0600 tomorrow morning,CREATE_ALARM,alarm
+Aaj raat ke group reminder ko apne khud ke drinks lane ke liye update kare,Update tonight ' s group reminder to say to bring your own drinks,UPDATE_REMINDER_TODO,reminder
+timer par kitna samay bacha hai,how much time left on timer,GET_TIMER,timer
+Is Thursday ke liye mere total reminders kya he?,What is the total of my reminders for this Thursday ?,GET_REMINDER_AMOUNT,reminder
+Please Selena Gomez ka latest song play karo,Please play the latest song by Selena Gomez,PLAY_MUSIC,music
+kya kal barish hone wali hai ?,is it going to rain tomorrow ?,GET_WEATHER,weather
+Friday dopahar ke lunch ke liye alarm lagaye .,Create alarm for Friday lunchtime .,CREATE_ALARM,alarm
+kya kal humare pas freezing ka temperatures hoga,will we have freezing temperatures tomorrow,GET_WEATHER,weather
+Jose ko message send kare aur pooche ki usne mere rose bush ko paani pilaya,Send a message to Jose and ask if he watered my rose bush,SEND_MESSAGE,messaging
+timer par kitna waqt hogaya hai ?,how long has it been on the timer ?,GET_TIMER,timer
+adult contemporary ko bajao,play adult contemporary,PLAY_MUSIC,music
+clark county wAShington me Toy drives,Toy drives in clark county wAShington,GET_EVENT,event
+Agar mujhe raat 9 baje tak Cortland pahunchna hai to sabse choti drive konsi hai?,What is the shortest drive if I want to get to Cortland by 9 pm ?,GET_DIRECTIONS,navigation
+ye song ko dubaara mat bajao,Don ' t play this song again,REMOVE_FROM_PLAYLIST_MUSIC,music
+Charleston WV aur Valley Stream NY ke beech ki miles dikhaye,Show me the miles between Charleston WV and Valley Stream NY,GET_DISTANCE,navigation
+mai aaj ke liye apna mind badal diya kya ap mera reminder reset karsakte hai,I change my mind for today can you reset my reminder,DELETE_REMINDER,reminder
+Please mere sabhi alarms ko band kare,Please turn off all my alarms,SILENCE_ALARM,alarm
+Southern State Parkway par koi bhi flooding se mujhe bachna chahie ?,Any flooding on the Southern State Parkway I should avoid ?,GET_INFO_ROAD_CONDITION,navigation
+"Agar mai I - 5 coast ke niche se lu , to mai San Francisco kab tak pahunchunga ?","If I take I - 5 down the coast , when will I arrive in San Francisco ?",GET_ESTIMATED_ARRIVAL,navigation
+Kya El - salahy road pe subah 5 baje snow he ?,Is there is snow on El - salahy road 5 am ?,GET_INFO_ROAD_CONDITION,navigation
+Pandora par Cher ko bajao,Play Cher on Pandora,PLAY_MUSIC,music
+is week mere paas kya reminders hai,What reminders do I have this week,GET_REMINDER,reminder
+adults ke liye costume parties,adults costume parties,GET_EVENT,event
+Haley ke Twitter message ko sad face ke sath react kare .,React with a sad face to Haley ' s Twitter message .,REACT_MESSAGE,messaging
+tim ko message karo ki mujhe job ke baare me message karna band kare,message tim to stop messaging me about the job,SEND_MESSAGE,messaging
+har 6 minutes me alarm set kare,set an alarm every 6 minutes,CREATE_ALARM,alarm
+timer ko reset karo,Reset the timer .,RESTART_TIMER,timer
+mujhe boliye traffic kaisa hai,tell me what the traffic is like,GET_INFO_TRAFFIC,navigation
+timer ko reset karo,Reset the timer .,RESTART_TIMER,timer
+thumbs up ke sath react kare,react with a thumbs up,REACT_MESSAGE,messaging
+please kya aap sabhi alarms cancel karsakte hai ?,Can you please cancel all the alarms ?,DELETE_ALARM,alarm
+Ye timer kab khatam ho gaya?,When is this timer done ?,GET_TIMER,timer
+Is video message ko nahi dekh rahe hai,not looking at this video message,IGNORE_MESSAGE,messaging
+Kya is morning me roads snowy he?,Are the roads snowy this morning ?,GET_INFO_ROAD_CONDITION,navigation
+Naya timer banaye.,Make a new timer .,CREATE_TIMER,timer
+mere paas apne timer par kitna samay bacha hai ?,How much longer do I have left on my timer ?,GET_TIMER,timer
+Please is timer ko 20 minutes me badal do,Please change this timer to 20 minutes,UPDATE_TIMER,timer
+pichla gaana bajao,Play the previous song,PREVIOUS_TRACK_MUSIC,music
+kya kal sham 4 baje ke aas pas traffic hoga,will there be traffic around 4 pm tomorrow,GET_INFO_TRAFFIC,navigation
+is set ke liye timer ko band karen,Stop the timer for this set,PAUSE_TIMER,timer
+Ise snooze karo,Snooze this,SNOOZE_ALARM,alarm
+current track ko loop karen.,Loop the current track .,LOOP_MUSIC,music
+kal 8 am ke liye alarm set kare,set a alarm for tomorrow at 8 am,CREATE_ALARM,alarm
+ek alarm set karo,set up an alarm,CREATE_ALARM,alarm
+default music provider set karo,set default music provider,SET_DEFAULT_PROVIDER_MUSIC,music
+"Mere pas Johanna ko milne ka reminder set he , kab he vo ?","I have a reminder set to meet Johanna , when is that ?",GET_REMINDER_DATE_TIME,reminder
+Aaj karne ke liye mazedaar cheeze,Fun things to do today,GET_EVENT,event
+3pm ko review submit karne ke liye mujhe yaad dilaana na bhoolen,Be sure to remind me to submit the review at 3 pm,CREATE_REMINDER,reminder
+timer ko 15 minutes aur 30 seconds me update karen,Update timer to 15 minutes and 30 seconds,UPDATE_TIMER,timer
+Hamara sewing club meeting ka reminder kitne time ke liye set he?,Our sewing club meeting reminder is set for what time ?,GET_REMINDER_DATE_TIME,reminder
+Muje mere baseball game reminder ko Jason Fields ke sath share karna he .,I need to share my baseball game reminder with Jason Fields .,UPDATE_REMINDER,reminder
+mujhe mere timer par bache hue samay ke baare me bataen,Let me know of the remaining time on my timer,GET_TIMER,timer
+Bobby ko text kare,text Bobby,SEND_MESSAGE,messaging
+aaj raat 10 baje ke liye alarm set kare,Set alarm for 10 p . m . tonight,CREATE_ALARM,alarm
+Hamari discovery meetings ke baare me sare alerts dikhaye,Show all alerts about our discovery meetings .,GET_REMINDER,reminder
+aaj subah 8 baje aur subah 10 baje ke liye naya alarm lagaye,Create new alarms for 8 am and 10 am today,CREATE_ALARM,alarm
+TIMER me 5 MINUTES add kare,ADD 5 MINUTES TO THE TIMER,ADD_TIME_TIMER,timer
+Skype par chat karne ke liye Angry face,Angry face to the chat on Skype,REACT_MESSAGE,messaging
+Kal subah 6 baje ke liye alarm set kare,set alarm for 6 am tomorrow,CREATE_ALARM,alarm
+saint joseph aur gladstone ke beech ki doori kya hai,what is the distance between saint joseph and gladstone,GET_DISTANCE,navigation
+DJ Khaled ke Wild Thoughts bajao,Play Wild Thoughts by DJ Khaled,PLAY_MUSIC,music
+thoda gospel music bajao,Play some gospel music,PLAY_MUSIC,music
+ek doharaana chaaloo karen,turn on repeat one,LOOP_MUSIC,music
+Aaj ke liye car ko clean karne ka reminder set kare,Set a reminder to clean car for today,CREATE_REMINDER,reminder
+Aaj Clearwater Beach par mausam kaisa hai?,What ' s the weather at Clearwater Beach today ?,GET_WEATHER,weather
+Mujhe shaam 6 baje ko dinner alarm den,Give me a dinner alarm at 6 pm,CREATE_ALARM,alarm
+mujhe timer nahi chahiye,I dont need the timer,DELETE_TIMER,timer
+Evanescence ka first album bajao,Play Evanescence ' s first album,PLAY_MUSIC,music
+Thomas shoes reminder ko Bills shoes reminder me update kare,Update Thomas shoes reminder to Bills shoes reminder,UPDATE_REMINDER_TODO,reminder
+mujhe aaj raat Prozac lene ke liye yaad dilai,Remind me to take Prozac tonight,CREATE_REMINDER,reminder
+mere timer ko wapas chalu kare,Turn my timer back on,RESUME_TIMER,timer
+40 minutes ke liye ek alarm set karen,Set an alarm for 40 minutes,CREATE_ALARM,alarm
+roast hone me kitna time bacha hai,How much time is left on roast,GET_TIMER,timer
+Kya aaj raat ye freezing se neeche hojayega ?,Will it get below freezing tonight ?,GET_WEATHER,weather
+kya aaj Mumbai ke aas paas Fahrenheit me 49 ke aas paas hone wala hai,Is it going to be around 49 in Fahrenheit around Mumbai today,GET_WEATHER,weather
+Old Orchard Beach tak pohochne me kitna time lagega,How long will it take to get to Old Orchard Beach,GET_ESTIMATED_DURATION,navigation
+last timer ko repeat karo,repeat the last timer,RESTART_TIMER,timer
+is playlist ko indefinitely repeat kare .,Repeat this playlist indefinitely .,LOOP_MUSIC,music
+Alice ko message send karo aur pucho ki uski retirement party kab he,Send Alice a message and ask her when her retirement party is,SEND_MESSAGE,messaging
+Mere alarms ko display kare,Display my alarms,GET_ALARM,alarm
+mujhe ek dusra route boliye jisper kum traffic ho,Tell me a different route with less traffic,UPDATE_DIRECTIONS,navigation
+harry styles ke concerts,concerts by harry styles,GET_EVENT,event
+timer le,get timer,GET_TIMER,timer
+Alarm 10 minutes ke liye snooze kijiye,Snooze alarm for 10 minutes,SNOOZE_ALARM,alarm
+music band kijiye,turn off music,STOP_MUSIC,music
+Me tumhe sun raha hu .Stop.,I hear you . Stop .,SILENCE_ALARM,alarm
+"please , please , please - us alarm ko abhi band kare !","Please , please , please - stop that alarm now !",SILENCE_ALARM,alarm
+mere music app ko iHeartRadio ke roop me set karen,Set up my music app as iHeartRadio,SET_DEFAULT_PROVIDER_MUSIC,music
+Aaj raat sunset kitne baje he?,What time is sunset tonight ?,GET_SUNSET,weather
+Aaj shaam 6 baje se aaj shaam 9 baje tak groceries lene jane ke liye reminder ko change kare.,Change the reminder to go get groceries from this evening at 6 PM to this evening at 9 PM .,UPDATE_REMINDER_DATE_TIME,reminder
+mera time kya tha,what was my time,GET_TIMER,timer
+Thumbs down karo,Thumbs down,DISLIKE_MUSIC,music
+15 minutes ke liye timer set kare,set a timer for 15 minutes,CREATE_TIMER,timer
+mai sabhi active alarms ko dekhna chahta hu .,I wanna see all active alarms .,GET_ALARM,alarm
+larry ko kam ke baad pickup karne wala reminder nikaal den,remove the reminder to pickup larry after work,DELETE_REMINDER,reminder
+oven me food ke liye mere timer ke liye 10 minutes add kare,Add 10 minutes for my timer for the food in the oven,CREATE_TIMER,timer
+evening music ke naam se ek playlist banayen,build a playlist called evening music,CREATE_PLAYLIST_MUSIC,music
+45 minutes ke timer ko shuru karen,Start timer with 45 minutes,CREATE_TIMER,timer
+timer ko lamba karen,make the timer longer,ADD_TIME_TIMER,timer
+kal sunset ka samai kya hai,What time sunset tomorrow,GET_SUNSET,weather
+Kya highway 55 par koi accident huwa hai?,Is there an accident on highway 55,GET_INFO_TRAFFIC,navigation
+is winter kitna kharab hone wala hai,How bad is it going to be this winter,GET_WEATHER,weather
+ye music ko unlike karen,unlike this music,DISLIKE_MUSIC,music
+Aaj raat ke liye dinner ke reminder ko delete kare,delete the dinner reminder for tonight,DELETE_REMINDER,reminder
+mere timer me 5 minute add kardo,add 5 minutes to my timer,ADD_TIME_TIMER,timer
+gaana shuru karo,start the song over,REPLAY_MUSIC,music
+raat me Lincoln ke liye Directions,Directions to Lincoln at night,GET_DIRECTIONS,navigation
+kya aap ise favorite song ke rup me mark karsakte hai?,Can you mark this as a favorite song ?,LIKE_MUSIC,music
+kal 7 am ke liye alarm set kare,Set alarm for 7 am tomorrow,CREATE_ALARM,alarm
+anniversary luncheon ke bare me newcomer ke club ko RSVP karne ke liye reminder banao,Make a reminder to RSVP the Newcomer ' s Club about the anniversary luncheon .,CREATE_REMINDER,reminder
+Fido ke haircut ka reminder Friday se Saturday me change kare,Change reminder for Fido ' s haircut from Friday to Saturday,UPDATE_REMINDER_DATE_TIME,reminder
+Please track ten dobara play kare,Please play track ten again .,REPLAY_MUSIC,music
+Agle Sunday dopahar ko football game record karne ke liye DVR set karne ke liye reminder,reminder to set DVR to record the football game at noon next sunday,CREATE_REMINDER,reminder
+pichle 5 ghanto ke messages pado,Read messages from past 5 hours,GET_MESSAGE,messaging
+Muje bataye ki june me mere kitne soccer game reminders bache he.,Tell me how many soccer game reminders I have left in June,GET_REMINDER_AMOUNT,reminder
+"Agar mai subha 5 baje nikal jaaon to, Mai Denver se Albuquerque kitne baje pahunchunga?","If I leave at 5 am , what time will I arrive in Albuquerque from Denver ?",GET_ESTIMATED_ARRIVAL,navigation
+running timer par wapas jayein,return to the timer that is running,GET_TIMER,timer
+Sat night ke liye mere reminders padhen,read my reminders for Sat night,GET_REMINDER,reminder
+boiler cleaning ke liye mera reminder kab hai,when is my reminder for the boiler cleaning,GET_REMINDER_DATE_TIME,reminder
+kya app current track ko skip kar sakte hai,can you skip the current track,SKIP_TRACK_MUSIC,music
+is week ke liye mere sarey alarms bataye,Show me all my alarms for this week .,GET_ALARM,alarm
+Wisconsin ke liye mujhe agle 5 din ke mousam ka forecast dijiye.,Give me a weather forecast for the next 5 days for Wisconsin,GET_WEATHER,weather
+aaj ke dopahar 2 baje ke reminder ko kal usi samay ke liye badal do,Change today ' s 2 pm reminder to same time tomorrow,UPDATE_REMINDER_DATE_TIME,reminder
+Please muje July me Christmas ke presents send karne ke liye kal remind karaye.,Please remind me to send out Christmas in July presents tomorrow .,CREATE_REMINDER,reminder
+kya los angeles jaane ke liye traffic hai,is there traffic going to los angeles,GET_INFO_TRAFFIC,navigation
+Please meri playlist me add karo.,Add to my playlist please .,ADD_TO_PLAYLIST_MUSIC,music
+Please 90s grunge ki playlist create karo,Please create playlist of 90s grunge,CREATE_PLAYLIST_MUSIC,music
+Mere timer ko update kariye to an hour,Update my timer to an hour,UPDATE_TIMER,timer
+weekends par alarm cancel kardo,Cancel alarm on weekends,DELETE_ALARM,alarm
+Agle 3 hafton ke liye mujhe jaanne ki zaroorat hai ki mondays par subha 6 baje aur 8 baje kab hai,I need to know when it is 6 am and 8 am on Mondays for the next 3 weeks,CREATE_ALARM,alarm
+10 - day ka forecast kya hai?,What is the 10 - day - forecast ?,GET_WEATHER,weather
+Is song ko delete kare,Delete this song,REMOVE_FROM_PLAYLIST_MUSIC,music
+kya kal new york city mein barish hogi ?,Is it going to rain in New York City tomorrow ?,GET_WEATHER,weather
+is song ko dislike kare,dislike this song,DISLIKE_MUSIC,music
+please aaj subah 10 baje ka alarm set kare,Please set an alarm for 10 am today,CREATE_ALARM,alarm
+kya aap mujhe is din ke anth tak mera survey submit karne ke liye yaad dilasakte hai?,Can you remind me to submit my survey by this day end ?,CREATE_REMINDER,reminder
+mere liye country music bajao,play me country music,PLAY_MUSIC,music
+Jim ke ye poochne ke liye message kare ki vo San Jose ka raasta janta he.,Send a message to Jim asking if he knows the way to San Jose .,SEND_MESSAGE,messaging
+August 10th tak Matthew ko CYO basketball mei register karne ke liye reminder set kare,Create a reminder to register Matthew for CYO basketball by August 10th .,CREATE_REMINDER,reminder
+Mujhe aaj ke liye mere reminders padhen,Read me my reminders for today,GET_REMINDER,reminder
+Is song ko loop karen,loop this song,LOOP_MUSIC,music
+iss timer mein kitna samay hai,How much longer on this timer ?,GET_TIMER,timer
+phoenix me traffic kis samay kharab hai,What times are traffic bad in phoenix,GET_INFO_TRAFFIC,navigation
+kya France me acha mousam hai ?,Is a nice weather in France ?,GET_WEATHER,weather
+Kya muje Penfield me football game me winter hat lane ki zarurat he,Do I need to bring a winter hat to the football game in Penfield,GET_WEATHER,weather
+Please Is work out playlist ko naam den.,Please name this work out playlist .,CREATE_PLAYLIST_MUSIC,music
+kya aaj traffic smooth chal raha he,Is the traffic running smooth today,GET_INFO_TRAFFIC,navigation
+aaj raat 7 baje joes baseball game ke liye reminder set kare,sdet a reminder for joes baseball game at 7 pm tonight,CREATE_REMINDER,reminder
+aaj subha 11 baje ke liye ek naya alarm set karen.,Set a new alarm for this morning at 11 am .,CREATE_ALARM,alarm
+Mere paas Spain group ke kya messages he?,What messages do I have from the Spain group ?,GET_MESSAGE,messaging
+Tuesday ko subah 9 baje alarm band kardo,Make the alarm go off on Tuesday at 9 am,CREATE_ALARM,alarm
+Muje Saturday par delivery reminder chahiye jo Monday tak ka he,I want the delivery reminder on Saturday moved to Monday,UPDATE_REMINDER_DATE_TIME,reminder
+Kya aap us song ko meri love playlist me add karsakte hai?,Can you add that song to my love playlist ?,ADD_TO_PLAYLIST_MUSIC,music
+los angeles se las vegas tak ka mileage kya hai,what is the mileage from los angeles to las vegas,GET_DISTANCE,navigation
+is hafte Lahaina me Yoga,Yoga this week in Lahaina,GET_EVENT,event
+Sleep ke liye alarm,sleep alarm,SNOOZE_ALARM,alarm
+Chicago me agle weekend ko Beer tours,Beer tours next weekend in Chicago,GET_EVENT,event
+nahi - nafrat hai,Nope - hate it,DISLIKE_MUSIC,music
+Lan ko message kare ki mujhe bad me call kare jab mai ghar jaoon .,"message Lan call me later , when I go home .",SEND_MESSAGE,messaging
+ek pal ke liye timer band kardo,stop the timer for a moment,PAUSE_TIMER,timer
+Muje apni life me thoda alternative rock chahiye.,I need a little alternative rock in my life .,PLAY_MUSIC,music
+is track ko pause kare,Pause this track,PAUSE_MUSIC,music
+mujhe Wednesday raat 9 baje ke liye alarm laga do,make me an alarm for Wednesday at 9 pm,CREATE_ALARM,alarm
+Dopahar ke liye alarm set kare,Set an alarm for noon,CREATE_ALARM,alarm
+Next song ko skip kijiye,skip the next song,SKIP_TRACK_MUSIC,music
+October 5th par Bobby ki visit ka reminder set kare.,Set a reminder for Bobby ' s visit on October 5th .,CREATE_REMINDER,reminder
+Rabon raod pahunchne ke liye mujhe kitna samay lagega,How long is it going to take me to make it to Rabon road,GET_ESTIMATED_DURATION,navigation
+"Jen ko invitation party reminder se remove karo, wo jail me hai.","Remove Jen from the invitation party reminder , she is in jail .",UPDATE_REMINDER,reminder
+saare reminders mita den,erase all reminders,DELETE_REMINDER,reminder
+is song ko thumbs down kare,thumbs down this song,DISLIKE_MUSIC,music
+mera ETA kya hai,What is my ETA,GET_ESTIMATED_ARRIVAL,navigation
+Wednesday ki shaam ko sunset kya time kya hai,What time is sunset on Wednesday evening,GET_SUNSET,weather
+kya mai kal 7 pm ko phone mum naam se ek alarm create kar sakti hoon,can i create an alarm with the name phone mum at 7 pm tomorrow,CREATE_ALARM,alarm
+Please mujhe batayen ki baarish aaj honi chahiye .,Please tell me if it is supposed to rain today .,GET_WEATHER,weather
+saarey alarms hatado,erase all alarms,DELETE_ALARM,alarm
+Kya elm street ke construction ne abhi bhi traffic ko rok rakha he,Is construction on elm street still holding up traffic,GET_INFO_TRAFFIC,navigation
+2 baje tak townson pahunchne ke liye mujhe kab nikalna chahiye?,what time do i need to leave to get to towson by 2 ?,GET_ESTIMATED_DEPARTURE,navigation
+California ka weather update kya hai,What ' s the weather update for California ?,GET_WEATHER,weather
+Sacramento se Los Angeles tak tak ka miles mei sabse shortest route kaunsa hai,What is the shortest route in miles between Los Angeles and Sacramento,GET_DIRECTIONS,navigation
+Wednesday par dinner ke liye mere reminder ko remove kare.,Remove my reminder for dinner on Wednesday .,DELETE_REMINDER,reminder
+Koi aur alarms nahi,No more alarms,DELETE_ALARM,alarm
+George Jones ko play kare .,Play George Jones .,PLAY_MUSIC,music
+Birmingham mei is weekendweather kaisa rehne wala hai,What will the weather be in Birmingham over this weekend ?,GET_WEATHER,weather
+is weekend par concerts,concerts this weekend,GET_EVENT,event
+Kal ke liye mere pas konse reminders he,What reminders do I have for tomorrow,GET_REMINDER,reminder
+Mujhe event se 3 ghante pehle yaad dilaayen,Remind me 3 hours before the event,CREATE_REMINDER,reminder
+har minute ko 16 minutes ke liye alarm set karo,set alarm every minute for 16 minutes,CREATE_ALARM,alarm
+workout timer ko resume karo,Resume workout timer,RESUME_TIMER,timer
+Muje weather ke baare me remind karaye,remind me of the weather,GET_WEATHER,weather
+Mere timer two me kitna time bacha he,how much time left on timer two,GET_TIMER,timer
+mujhe monday ko mere appointment ke location ke bare mei please bataye,Tell me please about the location of my appointment reminder on Monday .,GET_REMINDER_LOCATION,reminder
+Timer ko delete kare,delete timer,DELETE_TIMER,timer
+agley hafte kutey ko vet ke paas le jane ke liye yaad dilaye,Delete the reminder to take the dog to the vet next week,DELETE_REMINDER,reminder
+kal sunrise kab hai,When is sunrise tomorrow,GET_SUNRISE,weather
+Kya me Novi se Ann Arbor 30 minutes me pohoch sakta hu?,Can I get from Novi to Ann Arbor in 30 minutes ?,GET_ESTIMATED_DURATION,navigation
+August 17th ke liye alert kis samay hai?,what time is the alert for August 17th ?,GET_REMINDER_DATE_TIME,reminder
+Muje 10 baje jagao,Wake me up at 10,CREATE_ALARM,alarm
+music ko play karna band karo,Stop playing music,STOP_MUSIC,music
+Cikampek Toll Road ka istemaal karke Jakarta ke liye samay nikaalen,Get the time to Jakarta using Cikampek Toll Road,GET_ESTIMATED_DURATION,navigation
+Kya aaj driving se boston se new york tak jane me bhaari traffic he,is there heavy traffic today driving from boston to new york,GET_INFO_TRAFFIC,navigation
+Please album ko loop me bajao.,Please play the album on loop .,LOOP_MUSIC,music
+Kya aaj football traffic bhaari hai,Is the football traffic heavy today,GET_INFO_TRAFFIC,navigation
+Robin Thicke ka Back Together ko repeat kare,Repeat Back Together by Robin Thicke,REPLAY_MUSIC,music
+mere current timer me ek ghanta add kardo,Add an hour to my current timer .,ADD_TIME_TIMER,timer
+aur Beyonce ke songs,more Beyonce songs,PLAY_MUSIC,music
+Hawaii me May me weather kesa rahega,What is the weather like in May in Hawaii,GET_WEATHER,weather
+dom ko bataye ki muje der ho rahi he aur me sorry nahi hu,tell dom i ' m late and i ' m not sorry,SEND_MESSAGE,messaging
+Twice dwara TT bajao,play TT by Twice,PLAY_MUSIC,music
+Meri doctor ki appointment ke liye reminder set kab he?,When is the reminder set for my doctor appointment ?,GET_REMINDER_DATE_TIME,reminder
+mujhe aaj raat apna kaam pura karne ke liye yaad dilayen,Remind me to complete my work tonight,CREATE_REMINDER,reminder
+Mere is weekend ke sabhi reminders ko reset kare aur is ke baarey me muje monday bataye,Reset all reminders I have for this weekend and tell me them on monday instead .,UPDATE_REMINDER_DATE_TIME,reminder
+kya aaj raat kuch ho raha hai jo mujhe pasand aaye,is there something going on tonight that i might like,GET_EVENT,event
+mere walking group se naye messages ke liye dekhen,Look for new messages from my walking group .,GET_MESSAGE,messaging
+Mujhe 13th Friday ke liye mausam batao,tell me the weather for Friday 13th,GET_WEATHER,weather
+DC to Seattle tak kitne miles he,how many miles is it from DC to Seattle,GET_DISTANCE,navigation
+Mere lunch reminder ko change kare,Change my lunch reminder,UPDATE_REMINDER,reminder
+kya mujhe kal jacket pehanni chahiye,should i wear a jacket tomorrow,GET_WEATHER,weather
+Chirstmas Day par Detroit me christmas parade ka time,Time of christmas parade in Detroit on Christmas Day,GET_EVENT,event
+Stan ko text kariye ki hum May mein fishing per aainge,Text Stan that we will come fishing in May .,SEND_MESSAGE,messaging
+kya mujhe kal sweater pehenne ki zarurat hai?,Do I need to wear a sweater tomorrow ?,GET_WEATHER,weather
+"please, is track ko thumbs up den.","Thumbs up this track , please .",LIKE_MUSIC,music
+Mujhe batao mere paas kitne reminders set kiye huwe hai,Tell me how many reminders I have set up,GET_REMINDER_AMOUNT,reminder
+meri appointentment ke liye tuesday ka reminder badal diya jaana chahiye.,The tuesday reminder for my appointment should be changed .,UPDATE_REMINDER,reminder
+same song repeat kare,repeat the same song,REPLAY_MUSIC,music
+mai mere dentist appointment ke reminder ka time badalna chahta hoon,i need to change the time of my dentist appointment reminder,UPDATE_REMINDER,reminder
